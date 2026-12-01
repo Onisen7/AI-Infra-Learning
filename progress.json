@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "courses": {
+    "1": {
+      "course": "Archived",
+      "learning": "Completed",
+      "lesson": "01-GPU-Architecture/Day01/README.md",
+      "learning_evidence": "学习者确认",
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/1",
+        "commit": "332cb981fe64a21a69071a11950d1100baeaed2a"
+      },
+      "experiments": {
+        "learner-original": {
+          "scope": "unspecified",
+          "status": "Experiment Pending",
+          "summary": "学习者的原始实验结果尚未提供",
+          "report": "01-GPU-Architecture/Day01/experiment_report.md"
+        },
+        "local-cpu": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "C++ 和 NumPy 示例通过，PyTorch 的 6 个默认规模均通过输出验证",
+          "report": "01-GPU-Architecture/Day01/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA C++ 和 PyTorch CUDA 实机运行与测量待执行",
+          "report": "01-GPU-Architecture/Day01/experiment_report.md"
+        }
+      }
+    },
+    "2": {
+      "course": "Archived",
+      "learning": "In Progress",
+      "lesson": "01-GPU-Architecture/Day02/README.md",
+      "learning_evidence": "课程已生成，学习者尚未确认全部完成",
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/1",
+        "commit": "332cb981fe64a21a69071a11950d1100baeaed2a"
+      },
+      "experiments": {
+        "local-simulator": {
+          "scope": "simulator",
+          "status": "Experiment Verified",
+          "summary": "Map、Zip 加法与乘法、ReLU 均通过，覆盖长度 1、32、37、65",
+          "report": "01-GPU-Architecture/Day02/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA C++、Numba 实机运行及 Block Size 测量待执行",
+          "report": "01-GPU-Architecture/Day02/experiment_report.md"
+        }
+      }
+    }
+  }
+}

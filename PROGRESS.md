@@ -1,22 +1,21 @@
-
 # 学习与实验进度
 
-已完成 **1/56（约 1.79%）**。
+本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-| 课程 | 学习状态 | 依据 |
-|---|---|---|
-| [Day 1](01-GPU-Architecture/Day01/README.md) | Completed | 学习者确认 |
-| [Day 2](01-GPU-Architecture/Day02/README.md) | In Progress | 课程已生成，学习者尚未确认全部完成 |
-| Day 3–56 | Pending | [学习路线](ROADMAP.md) |
+已生成 **2/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+
+| 课程 | 课程状态 | 个人学习 | 依据 |
+|---|---|---|---|
+| [Day 1](<01-GPU-Architecture/Day01/README.md>) | Archived | Completed | 学习者确认。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
+| [Day 2](<01-GPU-Architecture/Day02/README.md>) | Archived | In Progress | 课程已生成，学习者尚未确认全部完成。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
+| 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
 
-| 范围 | 状态 |
-|---|---|
-| Day 1 原始学习实验结果 | Pending，学习者未提供数据 |
-| Day 1 本地 CPU | C++ 和 NumPy 示例通过。PyTorch 的 6 个默认规模均通过输出验证。 |
-| Day 1 CUDA C++ 和 PyTorch CUDA | GPU validation pending |
-| Day 2 本地 Numba CUDA Simulator | Map、Zip 加法与乘法、ReLU 均通过，覆盖长度 1、32、37、65。 |
-| Day 2 CUDA C++、Numba 实机运行及 Block Size 测量 | GPU validation pending |
-
-见 [Day 1 实验报告](01-GPU-Architecture/Day01/experiment_report.md) 和 [Day 2 实验报告](01-GPU-Architecture/Day02/experiment_report.md)。
+| 课程 | 范围 | 状态 | 证据 |
+|---|---|---|---|
+| Day 1 | unspecified | Experiment Pending | 学习者的原始实验结果尚未提供。 [报告](<01-GPU-Architecture/Day01/experiment_report.md>) |
+| Day 1 | cpu | Experiment Verified | C++ 和 NumPy 示例通过，PyTorch 的 6 个默认规模均通过输出验证。 [报告](<01-GPU-Architecture/Day01/experiment_report.md>) |
+| Day 1 | gpu | Experiment Pending · GPU validation pending | CUDA C++ 和 PyTorch CUDA 实机运行与测量待执行。 [报告](<01-GPU-Architecture/Day01/experiment_report.md>) |
+| Day 2 | simulator | Experiment Verified | Map、Zip 加法与乘法、ReLU 均通过，覆盖长度 1、32、37、65。 [报告](<01-GPU-Architecture/Day02/experiment_report.md>) |
+| Day 2 | gpu | Experiment Pending · GPU validation pending | CUDA C++、Numba 实机运行及 Block Size 测量待执行。 [报告](<01-GPU-Architecture/Day02/experiment_report.md>) |

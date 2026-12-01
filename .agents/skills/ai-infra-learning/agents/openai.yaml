@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Infra Research Learning"
+  short_description: "Advance GPU and AI infrastructure research learning"
+  default_prompt: "使用 $ai-infra-learning 推进下一日研究学习课程。"
