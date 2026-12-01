@@ -1,0 +1,8 @@
+size,block_size,grid_size,median_ms,logical_gb_per_s,active_blocks_per_sm,theoretical_occupancy_pct,gpu,compute_capability,driver_api_version,runtime_api_version,nvcc_version,warmup,rounds,batch,verification
+4194304,16,,,,,,,,,,,,,,
+4194304,32,,,,,,,,,,,,,,
+4194304,64,,,,,,,,,,,,,,
+4194304,128,,,,,,,,,,,,,,
+4194304,256,,,,,,,,,,,,,,
+4194304,512,,,,,,,,,,,,,,
+4194304,1024,,,,,,,,,,,,,,
