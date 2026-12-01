@@ -1,0 +1,39 @@
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Compilers and local tools
+/build/
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ptx
+*.cubin
+*.nsys-rep
+*.ncu-rep
+/01-GPU-Architecture/Day01/cpu_vector_add
+/01-GPU-Architecture/Day01/vector_add
+/01-GPU-Architecture/Day02/bin/
+.DS_Store
+
+# Credentials and local artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.onnx
+/outputs/
+/models/
+/data/
