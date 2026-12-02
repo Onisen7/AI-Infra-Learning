@@ -1,0 +1,7 @@
+size,stride,block_size,grid_size,median_ms,logical_gb_per_s,gpu,compute_capability,driver_api_version,runtime_api_version,warmup,rounds,launches_per_round,verification
+4194304,1,128,,,,,,,,,,,
+4194304,2,128,,,,,,,,,,,
+4194304,4,128,,,,,,,,,,,
+4194304,8,128,,,,,,,,,,,
+4194304,16,128,,,,,,,,,,,
+4194304,32,128,,,,,,,,,,,

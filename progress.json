@@ -54,6 +54,25 @@
           "report": "01-GPU-Architecture/Day02/experiment_report.md"
         }
       }
+    },
+    "3": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day03/README.md",
+      "experiments": {
+        "cpu-memory-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "6 项 CPU 模型与索引对拍测试通过",
+          "report": "01-GPU-Architecture/Day03/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、正确性、CUDA Events 计时与 Nsight Compute 计数待执行",
+          "report": "01-GPU-Architecture/Day03/experiment_report.md"
+        }
+      }
     }
   }
 }
