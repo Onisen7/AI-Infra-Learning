@@ -206,6 +206,25 @@
           "report": "02-CUDA-Basics/Day10/experiment_report.md"
         }
       }
+    },
+    "11": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day11/README.md",
+      "experiments": {
+        "cpu-transpose": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖矩形、两种映射与守卫",
+          "report": "02-CUDA-Basics/Day11/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、事件计时与 profiler 待执行",
+          "report": "02-CUDA-Basics/Day11/experiment_report.md"
+        }
+      }
     }
   }
 }

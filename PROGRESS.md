@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **10/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **11/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -16,6 +16,7 @@
 | [Day 8](<02-CUDA-Basics/Day08/README.md>) | Generated | Pending | — |
 | [Day 9](<02-CUDA-Basics/Day09/README.md>) | Generated | Pending | — |
 | [Day 10](<02-CUDA-Basics/Day10/README.md>) | Generated | Pending | — |
+| [Day 11](<02-CUDA-Basics/Day11/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -43,3 +44,5 @@
 | Day 9 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、正常链路和零线程配置错误的实机验证待运行。 [报告](<02-CUDA-Basics/Day09/experiment_report.md>) |
 | Day 10 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖二维网格、不同 ld、矩形尾部和守卫。 [报告](<02-CUDA-Basics/Day10/experiment_report.md>) |
 | Day 10 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<02-CUDA-Basics/Day10/experiment_report.md>) |
+| Day 11 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖矩形、两种映射与守卫。 [报告](<02-CUDA-Basics/Day11/experiment_report.md>) |
+| Day 11 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、事件计时与 profiler 待执行。 [报告](<02-CUDA-Basics/Day11/experiment_report.md>) |
