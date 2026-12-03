@@ -32,6 +32,7 @@
 - [Day 12 · 两段设备归约](02-CUDA-Basics/Day12/README.md)
 - [Day 13 · CUDA Streams 与异步传输](02-CUDA-Basics/Day13/README.md)
 - [Day 14 · CUDA Kernel 阶段验收](02-CUDA-Basics/Day14/README.md)
+- [Day 15 · 朴素 FP32 SGEMM 基线](04-Kernel-Optimization/Day15/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
