@@ -472,6 +472,25 @@
           "report": "05-Triton/Day24/experiment_report.md"
         }
       }
+    },
+    "25": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day25/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU tests passed (large logits, shift invariance, long and singleton rows, invalid inputs)",
+          "report": "05-Triton/Day25/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: FP32 and FP16 vs PyTorch float64 reference and CUDA timings",
+          "report": "05-Triton/Day25/experiment_report.md"
+        }
+      }
     }
   }
 }
