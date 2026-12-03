@@ -396,6 +396,25 @@
           "report": "04-Kernel-Optimization/Day20/experiment_report.md"
         }
       }
+    },
+    "21": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day21/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "23 Phase 3 CPU tests passed including matched review and incomplete-input cases",
+          "report": "04-Kernel-Optimization/Day21/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: paired Day 15 and Day 20 CUDA results and profiling",
+          "report": "04-Kernel-Optimization/Day21/experiment_report.md"
+        }
+      }
     }
   }
 }

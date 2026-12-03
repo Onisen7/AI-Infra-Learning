@@ -11,7 +11,7 @@
 |---|---|---|
 | 1 | 1–7 | GPU Architecture、CUDA Programming Model · [GPU-Puzzles](https://github.com/srush/GPU-Puzzles) |
 | 2 | 8–14 | CUDA Kernel Development · [LeetGPU](https://leetgpu.com/) 和 CUDATutorial |
-| 3 | 15–21 | Kernel Optimization · [SGEMM_CUDA](https://github.com/siboehm/SGEMM_CUDA)、[LeetCUDA](https://github.com/DefTruth/LeetCUDA) |
+| 3 | 15–21 | Kernel Optimization · [SGEMM_CUDA](https://github.com/siboehm/SGEMM_CUDA)、[LeetCUDA](https://github.com/xlite-dev/LeetCUDA) |
 | 4 | 22–28 | Triton、Operator Fusion · [Triton-Puzzles](https://github.com/gpu-mode/Triton-Puzzles) |
 | 5 | 29–35 | Compiler Fundamentals、LLVM IR · [LLVM Kaleidoscope](https://llvm.org/docs/tutorial/) |
 | 6 | 36–42 | MLIR、TVM、AI Compiler · [MLIR Toy](https://mlir.llvm.org/docs/Tutorials/Toy/)、Mini Tensor Compiler |
@@ -38,6 +38,7 @@
 - [Day 18 · 合并访问、对齐与向量化](04-Kernel-Optimization/Day18/README.md)
 - [Day 19 · Roofline 与 GPU Profiling](04-Kernel-Optimization/Day19/README.md)
 - [Day 20 · SGEMM 参数搜索](04-Kernel-Optimization/Day20/README.md)
+- [Day 21 · SGEMM 与 LeetCUDA 阶段复盘](04-Kernel-Optimization/Day21/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
