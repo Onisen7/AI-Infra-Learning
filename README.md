@@ -39,6 +39,7 @@
 - [Day 19 · Roofline 与 GPU Profiling](04-Kernel-Optimization/Day19/README.md)
 - [Day 20 · SGEMM 参数搜索](04-Kernel-Optimization/Day20/README.md)
 - [Day 21 · SGEMM 与 LeetCUDA 阶段复盘](04-Kernel-Optimization/Day21/README.md)
+- [Day 22 · Triton Program ID 与 mask](05-Triton/Day22/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

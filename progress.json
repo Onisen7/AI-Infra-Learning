@@ -415,6 +415,25 @@
           "report": "04-Kernel-Optimization/Day21/experiment_report.md"
         }
       }
+    },
+    "22": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day22/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (grid tail, output guards and invalid block)",
+          "report": "05-Triton/Day22/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: Triton and PyTorch output checks, CUDA event benchmark",
+          "report": "05-Triton/Day22/experiment_report.md"
+        }
+      }
     }
   }
 }

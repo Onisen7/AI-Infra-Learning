@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **21/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **22/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -27,6 +27,7 @@
 | [Day 19](<04-Kernel-Optimization/Day19/README.md>) | Generated | Pending | — |
 | [Day 20](<04-Kernel-Optimization/Day20/README.md>) | Generated | Pending | — |
 | [Day 21](<04-Kernel-Optimization/Day21/README.md>) | Generated | Pending | — |
+| [Day 22](<05-Triton/Day22/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -76,3 +77,5 @@
 | Day 20 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: correctness before all 16 measurements, followed by per-shape ranking。 [报告](<04-Kernel-Optimization/Day20/experiment_report.md>) |
 | Day 21 | cpu | Experiment Verified | 23 Phase 3 CPU tests passed including matched review and incomplete-input cases。 [报告](<04-Kernel-Optimization/Day21/experiment_report.md>) |
 | Day 21 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: paired Day 15 and Day 20 CUDA results and profiling。 [报告](<04-Kernel-Optimization/Day21/experiment_report.md>) |
+| Day 22 | cpu | Experiment Verified | 3 CPU tests passed (grid tail, output guards and invalid block)。 [报告](<05-Triton/Day22/experiment_report.md>) |
+| Day 22 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: Triton and PyTorch output checks, CUDA event benchmark。 [报告](<05-Triton/Day22/experiment_report.md>) |
