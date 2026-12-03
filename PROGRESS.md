@@ -2,13 +2,14 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **3/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **4/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
 | [Day 1](<01-GPU-Architecture/Day01/README.md>) | Archived | Completed | 学习者确认。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
 | [Day 2](<01-GPU-Architecture/Day02/README.md>) | Archived | In Progress | 课程已生成，学习者尚未确认全部完成。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
 | [Day 3](<01-GPU-Architecture/Day03/README.md>) | Generated | Pending | — |
+| [Day 4](<01-GPU-Architecture/Day04/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -22,3 +23,5 @@
 | Day 2 | gpu | Experiment Pending · GPU validation pending | CUDA C++、Numba 实机运行及 Block Size 测量待执行。 [报告](<01-GPU-Architecture/Day02/experiment_report.md>) |
 | Day 3 | cpu | Experiment Verified | 6 项 CPU 模型与索引对拍测试通过。 [报告](<01-GPU-Architecture/Day03/experiment_report.md>) |
 | Day 3 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、正确性、CUDA Events 计时与 Nsight Compute 计数待执行。 [报告](<01-GPU-Architecture/Day03/experiment_report.md>) |
+| Day 4 | cpu | Experiment Verified | 8 项 CPU 测试通过，覆盖 stencil 边界与 bank 模型。 [报告](<01-GPU-Architecture/Day04/experiment_report.md>) |
+| Day 4 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、Compute Sanitizer 与事件计时待执行。 [报告](<01-GPU-Architecture/Day04/experiment_report.md>) |

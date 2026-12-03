@@ -1,0 +1,3 @@
+size,variant,block_size,dynamic_shared_bytes,median_ms,logical_gb_per_s,gpu,compute_capability,driver_api_version,runtime_api_version,warmup,rounds,launches_per_round,verification
+4194304,naive,128,0,,,,,,,,,,
+4194304,tiled,128,520,,,,,,,,,,
