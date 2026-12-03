@@ -30,6 +30,7 @@
 - [Day 10 · 二维索引](02-CUDA-Basics/Day10/README.md)
 - [Day 11 · Naive transpose](02-CUDA-Basics/Day11/README.md)
 - [Day 12 · 两段设备归约](02-CUDA-Basics/Day12/README.md)
+- [Day 13 · CUDA Streams 与异步传输](02-CUDA-Basics/Day13/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

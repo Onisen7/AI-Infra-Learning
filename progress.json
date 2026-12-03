@@ -244,6 +244,25 @@
           "report": "02-CUDA-Basics/Day12/experiment_report.md"
         }
       }
+    },
+    "13": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day13/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU model tests passed (chunk boundaries, ownership, exact output and invalid dimensions)",
+          "report": "02-CUDA-Basics/Day13/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: compile and run all four stream/memory modes, then collect device timeline",
+          "report": "02-CUDA-Basics/Day13/experiment_report.md"
+        }
+      }
     }
   }
 }

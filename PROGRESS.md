@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **12/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **13/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -18,6 +18,7 @@
 | [Day 10](<02-CUDA-Basics/Day10/README.md>) | Generated | Pending | — |
 | [Day 11](<02-CUDA-Basics/Day11/README.md>) | Generated | Pending | — |
 | [Day 12](<02-CUDA-Basics/Day12/README.md>) | Generated | Pending | — |
+| [Day 13](<02-CUDA-Basics/Day13/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -49,3 +50,5 @@
 | Day 11 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、事件计时与 profiler 待执行。 [报告](<02-CUDA-Basics/Day11/experiment_report.md>) |
 | Day 12 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖边界、strided 分配和两种收尾。 [报告](<02-CUDA-Basics/Day12/experiment_report.md>) |
 | Day 12 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、shuffle 与事件计时待执行。 [报告](<02-CUDA-Basics/Day12/experiment_report.md>) |
+| Day 13 | cpu | Experiment Verified | 4 CPU model tests passed (chunk boundaries, ownership, exact output and invalid dimensions)。 [报告](<02-CUDA-Basics/Day13/experiment_report.md>) |
+| Day 13 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: compile and run all four stream/memory modes, then collect device timeline。 [报告](<02-CUDA-Basics/Day13/experiment_report.md>) |
