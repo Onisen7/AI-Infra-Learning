@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **26/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **27/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -32,6 +32,7 @@
 | [Day 24](<05-Triton/Day24/README.md>) | Generated | Pending | — |
 | [Day 25](<05-Triton/Day25/README.md>) | Generated | Pending | — |
 | [Day 26](<05-Triton/Day26/README.md>) | Generated | Pending | — |
+| [Day 27](<05-Triton/Day27/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -91,3 +92,5 @@
 | Day 25 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: FP32 and FP16 vs PyTorch float64 reference and CUDA timings。 [报告](<05-Triton/Day25/experiment_report.md>) |
 | Day 26 | cpu | Experiment Verified | 3 CPU tests passed (cutoff semantics, separate-vs-fused equivalence, and traffic model)。 [报告](<05-Triton/Day26/experiment_report.md>) |
 | Day 26 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: one versus three CUDA launches and actual event timing。 [报告](<05-Triton/Day26/experiment_report.md>) |
+| Day 27 | cpu | Experiment Verified | 3 CPU tests passed (grid per candidate, shape-keyed choices and teaching ties)。 [报告](<05-Triton/Day27/experiment_report.md>) |
+| Day 27 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: first-call autotune and steady-state timings, guards and chosen config。 [报告](<05-Triton/Day27/experiment_report.md>) |
