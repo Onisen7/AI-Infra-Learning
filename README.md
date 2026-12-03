@@ -37,6 +37,7 @@
 - [Day 17 · Register Tiling 与每线程多输出](04-Kernel-Optimization/Day17/README.md)
 - [Day 18 · 合并访问、对齐与向量化](04-Kernel-Optimization/Day18/README.md)
 - [Day 19 · Roofline 与 GPU Profiling](04-Kernel-Optimization/Day19/README.md)
+- [Day 20 · SGEMM 参数搜索](04-Kernel-Optimization/Day20/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
