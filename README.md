@@ -43,6 +43,7 @@
 - [Day 23 · Triton 二维 stride 与布局](05-Triton/Day23/README.md)
 - [Day 24 · Triton Row Reduction 与 Broadcast](05-Triton/Day24/README.md)
 - [Day 25 · 数值稳定的 Triton Softmax](05-Triton/Day25/README.md)
+- [Day 26 · Triton Operator Fusion](05-Triton/Day26/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

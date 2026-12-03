@@ -491,6 +491,25 @@
           "report": "05-Triton/Day25/experiment_report.md"
         }
       }
+    },
+    "26": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day26/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (cutoff semantics, separate-vs-fused equivalence, and traffic model)",
+          "report": "05-Triton/Day26/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: one versus three CUDA launches and actual event timing",
+          "report": "05-Triton/Day26/experiment_report.md"
+        }
+      }
     }
   }
 }
