@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **13/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **14/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -19,6 +19,7 @@
 | [Day 11](<02-CUDA-Basics/Day11/README.md>) | Generated | Pending | — |
 | [Day 12](<02-CUDA-Basics/Day12/README.md>) | Generated | Pending | — |
 | [Day 13](<02-CUDA-Basics/Day13/README.md>) | Generated | Pending | — |
+| [Day 14](<02-CUDA-Basics/Day14/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -52,3 +53,5 @@
 | Day 12 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、shuffle 与事件计时待执行。 [报告](<02-CUDA-Basics/Day12/experiment_report.md>) |
 | Day 13 | cpu | Experiment Verified | 4 CPU model tests passed (chunk boundaries, ownership, exact output and invalid dimensions)。 [报告](<02-CUDA-Basics/Day13/experiment_report.md>) |
 | Day 13 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: compile and run all four stream/memory modes, then collect device timeline。 [报告](<02-CUDA-Basics/Day13/experiment_report.md>) |
+| Day 14 | cpu | Experiment Verified | 24 Day 8–13 CPU tests and 3 runner tests passed。 [报告](<02-CUDA-Basics/Day14/experiment_report.md>) |
+| Day 14 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: six nvcc builds and --check runs, repeat CSV and optional timeline。 [报告](<02-CUDA-Basics/Day14/experiment_report.md>) |

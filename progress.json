@@ -263,6 +263,25 @@
           "report": "02-CUDA-Basics/Day13/experiment_report.md"
         }
       }
+    },
+    "14": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day14/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "24 Day 8–13 CPU tests and 3 runner tests passed",
+          "report": "02-CUDA-Basics/Day14/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: six nvcc builds and --check runs, repeat CSV and optional timeline",
+          "report": "02-CUDA-Basics/Day14/experiment_report.md"
+        }
+      }
     }
   }
 }
