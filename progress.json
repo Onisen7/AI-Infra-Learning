@@ -339,6 +339,25 @@
           "report": "04-Kernel-Optimization/Day17/experiment_report.md"
         }
       }
+    },
+    "18": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day18/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU tests passed (sectors, tails, padding, and invalid stride)",
+          "report": "04-Kernel-Optimization/Day18/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: nvcc build, five modes and optional actual instruction/counter checks",
+          "report": "04-Kernel-Optimization/Day18/experiment_report.md"
+        }
+      }
     }
   }
 }
