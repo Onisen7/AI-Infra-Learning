@@ -320,6 +320,25 @@
           "report": "04-Kernel-Optimization/Day16/experiment_report.md"
         }
       }
+    },
+    "17": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day17/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (unique output ownership, reference agreement and invalid configuration)",
+          "report": "04-Kernel-Optimization/Day17/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: nvcc variants and ptxas resources, then exact launch and event benchmarks",
+          "report": "04-Kernel-Optimization/Day17/experiment_report.md"
+        }
+      }
     }
   }
 }
