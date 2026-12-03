@@ -225,6 +225,25 @@
           "report": "02-CUDA-Basics/Day11/experiment_report.md"
         }
       }
+    },
+    "12": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day12/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖边界、strided 分配和两种收尾",
+          "report": "02-CUDA-Basics/Day12/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、shuffle 与事件计时待执行",
+          "report": "02-CUDA-Basics/Day12/experiment_report.md"
+        }
+      }
     }
   }
 }
