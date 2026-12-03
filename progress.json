@@ -301,6 +301,25 @@
           "report": "04-Kernel-Optimization/Day15/experiment_report.md"
         }
       }
+    },
+    "16": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day16/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (rectangular M/N/K tails, full-tile request counts and invalid tile)",
+          "report": "04-Kernel-Optimization/Day16/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: compile and benchmark naive and tile sizes 8 and 16",
+          "report": "04-Kernel-Optimization/Day16/experiment_report.md"
+        }
+      }
     }
   }
 }

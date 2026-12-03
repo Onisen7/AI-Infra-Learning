@@ -1,0 +1,7 @@
+mode,m,n,k,device_median_ms,gflops,max_abs_error
+naive,127,251,65,,,
+tiled_8,127,251,65,,,
+tiled_16,127,251,65,,,
+naive,256,256,256,,,
+tiled_8,256,256,256,,,
+tiled_16,256,256,256,,,

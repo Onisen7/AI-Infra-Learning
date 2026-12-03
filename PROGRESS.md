@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **15/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **16/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -21,6 +21,7 @@
 | [Day 13](<02-CUDA-Basics/Day13/README.md>) | Generated | Pending | — |
 | [Day 14](<02-CUDA-Basics/Day14/README.md>) | Generated | Pending | — |
 | [Day 15](<04-Kernel-Optimization/Day15/README.md>) | Generated | Pending | — |
+| [Day 16](<04-Kernel-Optimization/Day16/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -58,3 +59,5 @@
 | Day 14 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: six nvcc builds and --check runs, repeat CSV and optional timeline。 [报告](<02-CUDA-Basics/Day14/experiment_report.md>) |
 | Day 15 | cpu | Experiment Verified | 4 CPU tests passed (matrix values, signs, rectangular output mapping and dimension checks)。 [报告](<04-Kernel-Optimization/Day15/experiment_report.md>) |
 | Day 15 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: nvcc correctness and CUDA events, optional cuBLAS in pedantic mode。 [报告](<04-Kernel-Optimization/Day15/experiment_report.md>) |
+| Day 16 | cpu | Experiment Verified | 3 CPU tests passed (rectangular M/N/K tails, full-tile request counts and invalid tile)。 [报告](<04-Kernel-Optimization/Day16/experiment_report.md>) |
+| Day 16 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: compile and benchmark naive and tile sizes 8 and 16。 [报告](<04-Kernel-Optimization/Day16/experiment_report.md>) |
