@@ -1,0 +1,3 @@
+n,triton_separate_ms,triton_fused_ms,cuda_fused_ms,separate_over_fused,triton_over_cuda
+4099,,,,,
+1048579,,,,,

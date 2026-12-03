@@ -529,6 +529,25 @@
           "report": "05-Triton/Day27/experiment_report.md"
         }
       }
+    },
+    "28": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day28/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "22 Phase 4 CPU tests passed including fusion comparison and malformed metadata",
+          "report": "05-Triton/Day28/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline",
+          "report": "05-Triton/Day28/experiment_report.md"
+        }
+      }
     }
   }
 }

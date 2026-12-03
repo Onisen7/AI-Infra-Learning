@@ -45,6 +45,7 @@
 - [Day 25 · 数值稳定的 Triton Softmax](05-Triton/Day25/README.md)
 - [Day 26 · Triton Operator Fusion](05-Triton/Day26/README.md)
 - [Day 27 · Triton Autotune 与配置 Key](05-Triton/Day27/README.md)
+- [Day 28 · Triton-Puzzles 与 CUDA 对照](05-Triton/Day28/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
