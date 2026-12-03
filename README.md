@@ -23,6 +23,11 @@
 - [Day 3 · 全局内存与合并访问](01-GPU-Architecture/Day03/README.md)
 - [Day 4 · Shared Memory 与 barrier](01-GPU-Architecture/Day04/README.md)
 - [Day 5 · Warp 分歧](01-GPU-Architecture/Day05/README.md)
+- [Day 6 · Reduction 基础](01-GPU-Architecture/Day06/README.md)
+- [Day 7 · GPU-Puzzles 小结](01-GPU-Architecture/Day07/README.md)
+- [Day 8 · LeetGPU 入门与测试](02-CUDA-Basics/Day08/README.md)
+- [Day 9 · CUDA 错误模型](02-CUDA-Basics/Day09/README.md)
+- [Day 10 · 二维索引](02-CUDA-Basics/Day10/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

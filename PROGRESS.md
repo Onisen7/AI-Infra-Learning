@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **5/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **10/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -11,6 +11,11 @@
 | [Day 3](<01-GPU-Architecture/Day03/README.md>) | Generated | Pending | — |
 | [Day 4](<01-GPU-Architecture/Day04/README.md>) | Generated | Pending | — |
 | [Day 5](<01-GPU-Architecture/Day05/README.md>) | Generated | Pending | — |
+| [Day 6](<01-GPU-Architecture/Day06/README.md>) | Generated | Pending | — |
+| [Day 7](<01-GPU-Architecture/Day07/README.md>) | Generated | Pending | — |
+| [Day 8](<02-CUDA-Basics/Day08/README.md>) | Generated | Pending | — |
+| [Day 9](<02-CUDA-Basics/Day09/README.md>) | Generated | Pending | — |
+| [Day 10](<02-CUDA-Basics/Day10/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -28,3 +33,13 @@
 | Day 4 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、Compute Sanitizer 与事件计时待执行。 [报告](<01-GPU-Architecture/Day04/experiment_report.md>) |
 | Day 5 | cpu | Experiment Verified | 8 项 CPU 单元测试通过，覆盖任务重排、边界和分歧模型。 [报告](<01-GPU-Architecture/Day05/experiment_report.md>) |
 | Day 5 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、CUDA Events、反汇编和 profiler 待执行。 [报告](<01-GPU-Architecture/Day05/experiment_report.md>) |
+| Day 6 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖尾块归约、FP32 次序和边界。 [报告](<01-GPU-Architecture/Day06/experiment_report.md>) |
+| Day 6 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<01-GPU-Architecture/Day06/experiment_report.md>) |
+| Day 7 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖 Map、Zip、ReLU 与两种路径的逐块输出。 [报告](<01-GPU-Architecture/Day07/experiment_report.md>) |
+| Day 7 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<01-GPU-Architecture/Day07/experiment_report.md>) |
+| Day 8 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖向上取整、逐元素结果和尾部守卫。 [报告](<02-CUDA-Basics/Day08/experiment_report.md>) |
+| Day 8 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、事件计时与 LeetGPU 评测待运行。 [报告](<02-CUDA-Basics/Day08/experiment_report.md>) |
+| Day 9 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖配置拒绝和延迟失败的阶段模型。 [报告](<02-CUDA-Basics/Day09/experiment_report.md>) |
+| Day 9 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、正常链路和零线程配置错误的实机验证待运行。 [报告](<02-CUDA-Basics/Day09/experiment_report.md>) |
+| Day 10 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖二维网格、不同 ld、矩形尾部和守卫。 [报告](<02-CUDA-Basics/Day10/experiment_report.md>) |
+| Day 10 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<02-CUDA-Basics/Day10/experiment_report.md>) |

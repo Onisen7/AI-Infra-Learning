@@ -1,0 +1,5 @@
+size,variant,median_ms,verification
+1003,separate,,
+1003,fused,,
+1048576,separate,,
+1048576,fused,,

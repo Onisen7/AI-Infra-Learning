@@ -111,6 +111,101 @@
           "report": "01-GPU-Architecture/Day05/experiment_report.md"
         }
       }
+    },
+    "6": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day06/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖尾块归约、FP32 次序和边界",
+          "report": "01-GPU-Architecture/Day06/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍与性能测量待运行",
+          "report": "01-GPU-Architecture/Day06/experiment_report.md"
+        }
+      }
+    },
+    "7": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day07/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖 Map、Zip、ReLU 与两种路径的逐块输出",
+          "report": "01-GPU-Architecture/Day07/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍与性能测量待运行",
+          "report": "01-GPU-Architecture/Day07/experiment_report.md"
+        }
+      }
+    },
+    "8": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day08/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖向上取整、逐元素结果和尾部守卫",
+          "report": "02-CUDA-Basics/Day08/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、事件计时与 LeetGPU 评测待运行",
+          "report": "02-CUDA-Basics/Day08/experiment_report.md"
+        }
+      }
+    },
+    "9": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day09/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖配置拒绝和延迟失败的阶段模型",
+          "report": "02-CUDA-Basics/Day09/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、正常链路和零线程配置错误的实机验证待运行",
+          "report": "02-CUDA-Basics/Day09/experiment_report.md"
+        }
+      }
+    },
+    "10": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day10/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖二维网格、不同 ld、矩形尾部和守卫",
+          "report": "02-CUDA-Basics/Day10/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍与性能测量待运行",
+          "report": "02-CUDA-Basics/Day10/experiment_report.md"
+        }
+      }
     }
   }
 }
