@@ -92,6 +92,25 @@
           "report": "01-GPU-Architecture/Day04/experiment_report.md"
         }
       }
+    },
+    "5": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day05/README.md",
+      "experiments": {
+        "cpu-warp-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "8 项 CPU 单元测试通过，覆盖任务重排、边界和分歧模型",
+          "report": "01-GPU-Architecture/Day05/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、CUDA Events、反汇编和 profiler 待执行",
+          "report": "01-GPU-Architecture/Day05/experiment_report.md"
+        }
+      }
     }
   }
 }
