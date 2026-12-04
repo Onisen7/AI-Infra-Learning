@@ -73,6 +73,25 @@
           "report": "01-GPU-Architecture/Day03/experiment_report.md"
         }
       }
+    },
+    "4": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day04/README.md",
+      "experiments": {
+        "cpu-shared-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "8 项 CPU 测试通过，覆盖 stencil 边界与 bank 模型",
+          "report": "01-GPU-Architecture/Day04/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、Compute Sanitizer 与事件计时待执行",
+          "report": "01-GPU-Architecture/Day04/experiment_report.md"
+        }
+      }
     }
   }
 }
