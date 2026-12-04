@@ -20,6 +20,7 @@
 
 - [Day 1 · GPU 与 CUDA 初识](01-GPU-Architecture/Day01/README.md)
 - [Day 2 · CUDA 编程模型和线程调度](01-GPU-Architecture/Day02/README.md)
+- [Day 3 · 全局内存与合并访问](01-GPU-Architecture/Day03/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
