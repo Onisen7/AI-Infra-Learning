@@ -1,0 +1,9 @@
+rows,cols,layout,block_x,block_y,median_ms,verification
+73,130,read-major,16,8,,
+73,130,write-major,16,8,,
+73,130,read-major,32,8,,
+73,130,write-major,32,8,,
+1024,1537,read-major,16,8,,
+1024,1537,write-major,16,8,,
+1024,1537,read-major,32,8,,
+1024,1537,write-major,32,8,,

@@ -1,0 +1,5 @@
+mode,n,block,launches,modeled_global_bytes,device_median_ms
+separate,4099,256,3,98376,
+fused,4099,256,1,32792,
+separate,1048579,256,3,25165896,
+fused,1048579,256,1,8388632,

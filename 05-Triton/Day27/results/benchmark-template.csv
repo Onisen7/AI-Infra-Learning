@@ -1,0 +1,11 @@
+mode,n,block,num_warps,first_call_wall_ms,device_median_ms
+autotune,4099,,,,
+fixed,4099,128,4,,
+fixed,4099,256,4,,
+fixed,4099,512,4,,
+fixed,4099,512,8,,
+autotune,1048579,,,,
+fixed,1048579,128,4,,
+fixed,1048579,256,4,,
+fixed,1048579,512,4,,
+fixed,1048579,512,8,,

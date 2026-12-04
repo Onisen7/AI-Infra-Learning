@@ -1,0 +1,5 @@
+mode,m,n,k,level,traffic_bytes,peak_gflops,bandwidth_gbs,flops_per_byte,device_median_ms,achieved_gflops
+tiled_16,256,256,256,dram,,,,,,
+tiled_16,256,256,256,l2,,,,,,
+register_4,256,256,256,dram,,,,,,
+register_4,256,256,256,l2,,,,,,

@@ -1,0 +1,5 @@
+size,partials,final_variant,median_ms,verification
+1003,8,shared,,
+1003,8,shuffle,,
+1048576,8192,shared,,
+1048576,8192,shuffle,,

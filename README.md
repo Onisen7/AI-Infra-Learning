@@ -11,7 +11,7 @@
 |---|---|---|
 | 1 | 1–7 | GPU Architecture、CUDA Programming Model · [GPU-Puzzles](https://github.com/srush/GPU-Puzzles) |
 | 2 | 8–14 | CUDA Kernel Development · [LeetGPU](https://leetgpu.com/) 和 CUDATutorial |
-| 3 | 15–21 | Kernel Optimization · [SGEMM_CUDA](https://github.com/siboehm/SGEMM_CUDA)、[LeetCUDA](https://github.com/DefTruth/LeetCUDA) |
+| 3 | 15–21 | Kernel Optimization · [SGEMM_CUDA](https://github.com/siboehm/SGEMM_CUDA)、[LeetCUDA](https://github.com/xlite-dev/LeetCUDA) |
 | 4 | 22–28 | Triton、Operator Fusion · [Triton-Puzzles](https://github.com/gpu-mode/Triton-Puzzles) |
 | 5 | 29–35 | Compiler Fundamentals、LLVM IR · [LLVM Kaleidoscope](https://llvm.org/docs/tutorial/) |
 | 6 | 36–42 | MLIR、TVM、AI Compiler · [MLIR Toy](https://mlir.llvm.org/docs/Tutorials/Toy/)、Mini Tensor Compiler |
@@ -28,6 +28,24 @@
 - [Day 8 · LeetGPU 入门与测试](02-CUDA-Basics/Day08/README.md)
 - [Day 9 · CUDA 错误模型](02-CUDA-Basics/Day09/README.md)
 - [Day 10 · 二维索引](02-CUDA-Basics/Day10/README.md)
+- [Day 11 · Naive transpose](02-CUDA-Basics/Day11/README.md)
+- [Day 12 · 两段设备归约](02-CUDA-Basics/Day12/README.md)
+- [Day 13 · CUDA Streams 与异步传输](02-CUDA-Basics/Day13/README.md)
+- [Day 14 · CUDA Kernel 阶段验收](02-CUDA-Basics/Day14/README.md)
+- [Day 15 · 朴素 FP32 SGEMM 基线](04-Kernel-Optimization/Day15/README.md)
+- [Day 16 · Shared Memory 分块 SGEMM](04-Kernel-Optimization/Day16/README.md)
+- [Day 17 · Register Tiling 与每线程多输出](04-Kernel-Optimization/Day17/README.md)
+- [Day 18 · 合并访问、对齐与向量化](04-Kernel-Optimization/Day18/README.md)
+- [Day 19 · Roofline 与 GPU Profiling](04-Kernel-Optimization/Day19/README.md)
+- [Day 20 · SGEMM 参数搜索](04-Kernel-Optimization/Day20/README.md)
+- [Day 21 · SGEMM 与 LeetCUDA 阶段复盘](04-Kernel-Optimization/Day21/README.md)
+- [Day 22 · Triton Program ID 与 mask](05-Triton/Day22/README.md)
+- [Day 23 · Triton 二维 stride 与布局](05-Triton/Day23/README.md)
+- [Day 24 · Triton Row Reduction 与 Broadcast](05-Triton/Day24/README.md)
+- [Day 25 · 数值稳定的 Triton Softmax](05-Triton/Day25/README.md)
+- [Day 26 · Triton Operator Fusion](05-Triton/Day26/README.md)
+- [Day 27 · Triton Autotune 与配置 Key](05-Triton/Day27/README.md)
+- [Day 28 · Triton-Puzzles 与 CUDA 对照](05-Triton/Day28/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
