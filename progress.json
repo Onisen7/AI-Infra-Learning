@@ -73,6 +73,481 @@
           "report": "01-GPU-Architecture/Day03/experiment_report.md"
         }
       }
+    },
+    "4": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day04/README.md",
+      "experiments": {
+        "cpu-shared-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "8 项 CPU 测试通过，覆盖 stencil 边界与 bank 模型",
+          "report": "01-GPU-Architecture/Day04/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、Compute Sanitizer 与事件计时待执行",
+          "report": "01-GPU-Architecture/Day04/experiment_report.md"
+        }
+      }
+    },
+    "5": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day05/README.md",
+      "experiments": {
+        "cpu-warp-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "8 项 CPU 单元测试通过，覆盖任务重排、边界和分歧模型",
+          "report": "01-GPU-Architecture/Day05/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、CUDA Events、反汇编和 profiler 待执行",
+          "report": "01-GPU-Architecture/Day05/experiment_report.md"
+        }
+      }
+    },
+    "6": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day06/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖尾块归约、FP32 次序和边界",
+          "report": "01-GPU-Architecture/Day06/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍与性能测量待运行",
+          "report": "01-GPU-Architecture/Day06/experiment_report.md"
+        }
+      }
+    },
+    "7": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "01-GPU-Architecture/Day07/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖 Map、Zip、ReLU 与两种路径的逐块输出",
+          "report": "01-GPU-Architecture/Day07/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍与性能测量待运行",
+          "report": "01-GPU-Architecture/Day07/experiment_report.md"
+        }
+      }
+    },
+    "8": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day08/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖向上取整、逐元素结果和尾部守卫",
+          "report": "02-CUDA-Basics/Day08/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、事件计时与 LeetGPU 评测待运行",
+          "report": "02-CUDA-Basics/Day08/experiment_report.md"
+        }
+      }
+    },
+    "9": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day09/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖配置拒绝和延迟失败的阶段模型",
+          "report": "02-CUDA-Basics/Day09/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、正常链路和零线程配置错误的实机验证待运行",
+          "report": "02-CUDA-Basics/Day09/experiment_report.md"
+        }
+      }
+    },
+    "10": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day10/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖二维网格、不同 ld、矩形尾部和守卫",
+          "report": "02-CUDA-Basics/Day10/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍与性能测量待运行",
+          "report": "02-CUDA-Basics/Day10/experiment_report.md"
+        }
+      }
+    },
+    "11": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day11/README.md",
+      "experiments": {
+        "cpu-transpose": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖矩形、两种映射与守卫",
+          "report": "02-CUDA-Basics/Day11/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、事件计时与 profiler 待执行",
+          "report": "02-CUDA-Basics/Day11/experiment_report.md"
+        }
+      }
+    },
+    "12": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day12/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 项 CPU 测试通过，覆盖边界、strided 分配和两种收尾",
+          "report": "02-CUDA-Basics/Day12/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "CUDA 编译、实机对拍、shuffle 与事件计时待执行",
+          "report": "02-CUDA-Basics/Day12/experiment_report.md"
+        }
+      }
+    },
+    "13": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day13/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU model tests passed (chunk boundaries, ownership, exact output and invalid dimensions)",
+          "report": "02-CUDA-Basics/Day13/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: compile and run all four stream/memory modes, then collect device timeline",
+          "report": "02-CUDA-Basics/Day13/experiment_report.md"
+        }
+      }
+    },
+    "14": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "02-CUDA-Basics/Day14/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "24 Day 8–13 CPU tests and 3 runner tests passed",
+          "report": "02-CUDA-Basics/Day14/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: six nvcc builds and --check runs, repeat CSV and optional timeline",
+          "report": "02-CUDA-Basics/Day14/experiment_report.md"
+        }
+      }
+    },
+    "15": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day15/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU tests passed (matrix values, signs, rectangular output mapping and dimension checks)",
+          "report": "04-Kernel-Optimization/Day15/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: nvcc correctness and CUDA events, optional cuBLAS in pedantic mode",
+          "report": "04-Kernel-Optimization/Day15/experiment_report.md"
+        }
+      }
+    },
+    "16": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day16/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (rectangular M/N/K tails, full-tile request counts and invalid tile)",
+          "report": "04-Kernel-Optimization/Day16/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: compile and benchmark naive and tile sizes 8 and 16",
+          "report": "04-Kernel-Optimization/Day16/experiment_report.md"
+        }
+      }
+    },
+    "17": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day17/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (unique output ownership, reference agreement and invalid configuration)",
+          "report": "04-Kernel-Optimization/Day17/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: nvcc variants and ptxas resources, then exact launch and event benchmarks",
+          "report": "04-Kernel-Optimization/Day17/experiment_report.md"
+        }
+      }
+    },
+    "18": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day18/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU tests passed (sectors, tails, padding, and invalid stride)",
+          "report": "04-Kernel-Optimization/Day18/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: nvcc build, five modes and optional actual instruction/counter checks",
+          "report": "04-Kernel-Optimization/Day18/experiment_report.md"
+        }
+      }
+    },
+    "19": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day19/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed and educational Roofline notebook cell executed",
+          "report": "04-Kernel-Optimization/Day19/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: matched CUDA event rows and DRAM/L2 Nsight Compute profile",
+          "report": "04-Kernel-Optimization/Day19/experiment_report.md"
+        }
+      }
+    },
+    "20": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day20/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (complete selection, stable ties, and malformed results)",
+          "report": "04-Kernel-Optimization/Day20/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: correctness before all 16 measurements, followed by per-shape ranking",
+          "report": "04-Kernel-Optimization/Day20/experiment_report.md"
+        }
+      }
+    },
+    "21": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "04-Kernel-Optimization/Day21/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "23 Phase 3 CPU tests passed including matched review and incomplete-input cases",
+          "report": "04-Kernel-Optimization/Day21/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: paired Day 15 and Day 20 CUDA results and profiling",
+          "report": "04-Kernel-Optimization/Day21/experiment_report.md"
+        }
+      }
+    },
+    "22": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day22/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (grid tail, output guards and invalid block)",
+          "report": "05-Triton/Day22/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: Triton and PyTorch output checks, CUDA event benchmark",
+          "report": "05-Triton/Day22/experiment_report.md"
+        }
+      }
+    },
+    "23": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day23/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (transpose, padded nonzero offset and independent axis strides)",
+          "report": "05-Triton/Day23/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: rectangular Triton vs PyTorch, guarded output, three layouts",
+          "report": "05-Triton/Day23/experiment_report.md"
+        }
+      }
+    },
+    "24": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day24/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (true denominator, signed and singleton rows, constants and invalid shapes)",
+          "report": "05-Triton/Day24/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: masked row centering, guards and timing against eager PyTorch",
+          "report": "05-Triton/Day24/experiment_report.md"
+        }
+      }
+    },
+    "25": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day25/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "4 CPU tests passed (large logits, shift invariance, long and singleton rows, invalid inputs)",
+          "report": "05-Triton/Day25/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: FP32 and FP16 vs PyTorch float64 reference and CUDA timings",
+          "report": "05-Triton/Day25/experiment_report.md"
+        }
+      }
+    },
+    "26": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day26/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (cutoff semantics, separate-vs-fused equivalence, and traffic model)",
+          "report": "05-Triton/Day26/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: one versus three CUDA launches and actual event timing",
+          "report": "05-Triton/Day26/experiment_report.md"
+        }
+      }
+    },
+    "27": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day27/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "3 CPU tests passed (grid per candidate, shape-keyed choices and teaching ties)",
+          "report": "05-Triton/Day27/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: first-call autotune and steady-state timings, guards and chosen config",
+          "report": "05-Triton/Day27/experiment_report.md"
+        }
+      }
+    },
+    "28": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "05-Triton/Day28/README.md",
+      "experiments": {
+        "cpu-model": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "22 Phase 4 CPU tests passed including fusion comparison and malformed metadata",
+          "report": "05-Triton/Day28/experiment_report.md"
+        },
+        "cuda-hardware": {
+          "scope": "gpu",
+          "status": "Experiment Pending",
+          "summary": "GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline",
+          "report": "05-Triton/Day28/experiment_report.md"
+        }
+      }
     }
   }
 }

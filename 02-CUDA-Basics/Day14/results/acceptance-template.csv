@@ -1,0 +1,7 @@
+day,case,cpu_status,gpu_status,command,environment,evidence
+8,vector_add,Pending,Pending,,,
+9,error_pipeline,Pending,Pending,,,
+10,matrix_add,Pending,Pending,,,
+11,transpose,Pending,Pending,,,
+12,two_stage_reduce,Pending,Pending,,,
+13,stream_pipeline,Pending,Pending,,,

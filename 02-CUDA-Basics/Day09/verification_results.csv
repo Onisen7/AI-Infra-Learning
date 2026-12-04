@@ -1,0 +1,6 @@
+case,stage,observed_status
+normal,h2d,
+normal,launch-check,
+normal,synchronize,
+normal,d2h-and-verify,
+invalid-launch,launch-check,

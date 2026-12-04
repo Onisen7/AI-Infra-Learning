@@ -1,0 +1,7 @@
+mode,n,block,device_median_ms,logical_gb_s
+torch,4099,,,
+triton,4099,256,,
+triton,4099,1024,,
+torch,1048579,,,
+triton,1048579,256,,
+triton,1048579,1024,,

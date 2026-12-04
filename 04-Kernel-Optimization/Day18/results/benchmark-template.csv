@@ -1,0 +1,6 @@
+mode,n,stride,offset,elements_per_thread,device_median_ms,logical_gb_s
+scalar_aligned,1048579,1,0,1,,
+scalar_offset_1,1048579,1,1,1,,
+scalar_stride_4,1048579,4,0,1,,
+scalar_group_4,1048579,1,0,4,,
+vector_float4,1048579,1,0,4,,

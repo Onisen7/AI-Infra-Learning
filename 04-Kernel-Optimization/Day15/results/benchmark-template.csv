@@ -1,0 +1,5 @@
+mode,m,n,k,device_median_ms,gflops,max_abs_error
+naive,127,251,65,,,
+naive,256,256,256,,,
+cublas_pedantic,127,251,65,,,
+cublas_pedantic,256,256,256,,,

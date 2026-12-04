@@ -2,13 +2,38 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **3/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **28/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
 | [Day 1](<01-GPU-Architecture/Day01/README.md>) | Archived | Completed | 学习者确认。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
 | [Day 2](<01-GPU-Architecture/Day02/README.md>) | Archived | In Progress | 课程已生成，学习者尚未确认全部完成。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
 | [Day 3](<01-GPU-Architecture/Day03/README.md>) | Generated | Pending | — |
+| [Day 4](<01-GPU-Architecture/Day04/README.md>) | Generated | Pending | — |
+| [Day 5](<01-GPU-Architecture/Day05/README.md>) | Generated | Pending | — |
+| [Day 6](<01-GPU-Architecture/Day06/README.md>) | Generated | Pending | — |
+| [Day 7](<01-GPU-Architecture/Day07/README.md>) | Generated | Pending | — |
+| [Day 8](<02-CUDA-Basics/Day08/README.md>) | Generated | Pending | — |
+| [Day 9](<02-CUDA-Basics/Day09/README.md>) | Generated | Pending | — |
+| [Day 10](<02-CUDA-Basics/Day10/README.md>) | Generated | Pending | — |
+| [Day 11](<02-CUDA-Basics/Day11/README.md>) | Generated | Pending | — |
+| [Day 12](<02-CUDA-Basics/Day12/README.md>) | Generated | Pending | — |
+| [Day 13](<02-CUDA-Basics/Day13/README.md>) | Generated | Pending | — |
+| [Day 14](<02-CUDA-Basics/Day14/README.md>) | Generated | Pending | — |
+| [Day 15](<04-Kernel-Optimization/Day15/README.md>) | Generated | Pending | — |
+| [Day 16](<04-Kernel-Optimization/Day16/README.md>) | Generated | Pending | — |
+| [Day 17](<04-Kernel-Optimization/Day17/README.md>) | Generated | Pending | — |
+| [Day 18](<04-Kernel-Optimization/Day18/README.md>) | Generated | Pending | — |
+| [Day 19](<04-Kernel-Optimization/Day19/README.md>) | Generated | Pending | — |
+| [Day 20](<04-Kernel-Optimization/Day20/README.md>) | Generated | Pending | — |
+| [Day 21](<04-Kernel-Optimization/Day21/README.md>) | Generated | Pending | — |
+| [Day 22](<05-Triton/Day22/README.md>) | Generated | Pending | — |
+| [Day 23](<05-Triton/Day23/README.md>) | Generated | Pending | — |
+| [Day 24](<05-Triton/Day24/README.md>) | Generated | Pending | — |
+| [Day 25](<05-Triton/Day25/README.md>) | Generated | Pending | — |
+| [Day 26](<05-Triton/Day26/README.md>) | Generated | Pending | — |
+| [Day 27](<05-Triton/Day27/README.md>) | Generated | Pending | — |
+| [Day 28](<05-Triton/Day28/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -22,3 +47,53 @@
 | Day 2 | gpu | Experiment Pending · GPU validation pending | CUDA C++、Numba 实机运行及 Block Size 测量待执行。 [报告](<01-GPU-Architecture/Day02/experiment_report.md>) |
 | Day 3 | cpu | Experiment Verified | 6 项 CPU 模型与索引对拍测试通过。 [报告](<01-GPU-Architecture/Day03/experiment_report.md>) |
 | Day 3 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、正确性、CUDA Events 计时与 Nsight Compute 计数待执行。 [报告](<01-GPU-Architecture/Day03/experiment_report.md>) |
+| Day 4 | cpu | Experiment Verified | 8 项 CPU 测试通过，覆盖 stencil 边界与 bank 模型。 [报告](<01-GPU-Architecture/Day04/experiment_report.md>) |
+| Day 4 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、Compute Sanitizer 与事件计时待执行。 [报告](<01-GPU-Architecture/Day04/experiment_report.md>) |
+| Day 5 | cpu | Experiment Verified | 8 项 CPU 单元测试通过，覆盖任务重排、边界和分歧模型。 [报告](<01-GPU-Architecture/Day05/experiment_report.md>) |
+| Day 5 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、CUDA Events、反汇编和 profiler 待执行。 [报告](<01-GPU-Architecture/Day05/experiment_report.md>) |
+| Day 6 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖尾块归约、FP32 次序和边界。 [报告](<01-GPU-Architecture/Day06/experiment_report.md>) |
+| Day 6 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<01-GPU-Architecture/Day06/experiment_report.md>) |
+| Day 7 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖 Map、Zip、ReLU 与两种路径的逐块输出。 [报告](<01-GPU-Architecture/Day07/experiment_report.md>) |
+| Day 7 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<01-GPU-Architecture/Day07/experiment_report.md>) |
+| Day 8 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖向上取整、逐元素结果和尾部守卫。 [报告](<02-CUDA-Basics/Day08/experiment_report.md>) |
+| Day 8 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、事件计时与 LeetGPU 评测待运行。 [报告](<02-CUDA-Basics/Day08/experiment_report.md>) |
+| Day 9 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖配置拒绝和延迟失败的阶段模型。 [报告](<02-CUDA-Basics/Day09/experiment_report.md>) |
+| Day 9 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、正常链路和零线程配置错误的实机验证待运行。 [报告](<02-CUDA-Basics/Day09/experiment_report.md>) |
+| Day 10 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖二维网格、不同 ld、矩形尾部和守卫。 [报告](<02-CUDA-Basics/Day10/experiment_report.md>) |
+| Day 10 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍与性能测量待运行。 [报告](<02-CUDA-Basics/Day10/experiment_report.md>) |
+| Day 11 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖矩形、两种映射与守卫。 [报告](<02-CUDA-Basics/Day11/experiment_report.md>) |
+| Day 11 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、事件计时与 profiler 待执行。 [报告](<02-CUDA-Basics/Day11/experiment_report.md>) |
+| Day 12 | cpu | Experiment Verified | 4 项 CPU 测试通过，覆盖边界、strided 分配和两种收尾。 [报告](<02-CUDA-Basics/Day12/experiment_report.md>) |
+| Day 12 | gpu | Experiment Pending · GPU validation pending | CUDA 编译、实机对拍、shuffle 与事件计时待执行。 [报告](<02-CUDA-Basics/Day12/experiment_report.md>) |
+| Day 13 | cpu | Experiment Verified | 4 CPU model tests passed (chunk boundaries, ownership, exact output and invalid dimensions)。 [报告](<02-CUDA-Basics/Day13/experiment_report.md>) |
+| Day 13 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: compile and run all four stream/memory modes, then collect device timeline。 [报告](<02-CUDA-Basics/Day13/experiment_report.md>) |
+| Day 14 | cpu | Experiment Verified | 24 Day 8–13 CPU tests and 3 runner tests passed。 [报告](<02-CUDA-Basics/Day14/experiment_report.md>) |
+| Day 14 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: six nvcc builds and --check runs, repeat CSV and optional timeline。 [报告](<02-CUDA-Basics/Day14/experiment_report.md>) |
+| Day 15 | cpu | Experiment Verified | 4 CPU tests passed (matrix values, signs, rectangular output mapping and dimension checks)。 [报告](<04-Kernel-Optimization/Day15/experiment_report.md>) |
+| Day 15 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: nvcc correctness and CUDA events, optional cuBLAS in pedantic mode。 [报告](<04-Kernel-Optimization/Day15/experiment_report.md>) |
+| Day 16 | cpu | Experiment Verified | 3 CPU tests passed (rectangular M/N/K tails, full-tile request counts and invalid tile)。 [报告](<04-Kernel-Optimization/Day16/experiment_report.md>) |
+| Day 16 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: compile and benchmark naive and tile sizes 8 and 16。 [报告](<04-Kernel-Optimization/Day16/experiment_report.md>) |
+| Day 17 | cpu | Experiment Verified | 3 CPU tests passed (unique output ownership, reference agreement and invalid configuration)。 [报告](<04-Kernel-Optimization/Day17/experiment_report.md>) |
+| Day 17 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: nvcc variants and ptxas resources, then exact launch and event benchmarks。 [报告](<04-Kernel-Optimization/Day17/experiment_report.md>) |
+| Day 18 | cpu | Experiment Verified | 4 CPU tests passed (sectors, tails, padding, and invalid stride)。 [报告](<04-Kernel-Optimization/Day18/experiment_report.md>) |
+| Day 18 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: nvcc build, five modes and optional actual instruction/counter checks。 [报告](<04-Kernel-Optimization/Day18/experiment_report.md>) |
+| Day 19 | cpu | Experiment Verified | 3 CPU tests passed and educational Roofline notebook cell executed。 [报告](<04-Kernel-Optimization/Day19/experiment_report.md>) |
+| Day 19 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: matched CUDA event rows and DRAM/L2 Nsight Compute profile。 [报告](<04-Kernel-Optimization/Day19/experiment_report.md>) |
+| Day 20 | cpu | Experiment Verified | 3 CPU tests passed (complete selection, stable ties, and malformed results)。 [报告](<04-Kernel-Optimization/Day20/experiment_report.md>) |
+| Day 20 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: correctness before all 16 measurements, followed by per-shape ranking。 [报告](<04-Kernel-Optimization/Day20/experiment_report.md>) |
+| Day 21 | cpu | Experiment Verified | 23 Phase 3 CPU tests passed including matched review and incomplete-input cases。 [报告](<04-Kernel-Optimization/Day21/experiment_report.md>) |
+| Day 21 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: paired Day 15 and Day 20 CUDA results and profiling。 [报告](<04-Kernel-Optimization/Day21/experiment_report.md>) |
+| Day 22 | cpu | Experiment Verified | 3 CPU tests passed (grid tail, output guards and invalid block)。 [报告](<05-Triton/Day22/experiment_report.md>) |
+| Day 22 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: Triton and PyTorch output checks, CUDA event benchmark。 [报告](<05-Triton/Day22/experiment_report.md>) |
+| Day 23 | cpu | Experiment Verified | 3 CPU tests passed (transpose, padded nonzero offset and independent axis strides)。 [报告](<05-Triton/Day23/experiment_report.md>) |
+| Day 23 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: rectangular Triton vs PyTorch, guarded output, three layouts。 [报告](<05-Triton/Day23/experiment_report.md>) |
+| Day 24 | cpu | Experiment Verified | 3 CPU tests passed (true denominator, signed and singleton rows, constants and invalid shapes)。 [报告](<05-Triton/Day24/experiment_report.md>) |
+| Day 24 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: masked row centering, guards and timing against eager PyTorch。 [报告](<05-Triton/Day24/experiment_report.md>) |
+| Day 25 | cpu | Experiment Verified | 4 CPU tests passed (large logits, shift invariance, long and singleton rows, invalid inputs)。 [报告](<05-Triton/Day25/experiment_report.md>) |
+| Day 25 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: FP32 and FP16 vs PyTorch float64 reference and CUDA timings。 [报告](<05-Triton/Day25/experiment_report.md>) |
+| Day 26 | cpu | Experiment Verified | 3 CPU tests passed (cutoff semantics, separate-vs-fused equivalence, and traffic model)。 [报告](<05-Triton/Day26/experiment_report.md>) |
+| Day 26 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: one versus three CUDA launches and actual event timing。 [报告](<05-Triton/Day26/experiment_report.md>) |
+| Day 27 | cpu | Experiment Verified | 3 CPU tests passed (grid per candidate, shape-keyed choices and teaching ties)。 [报告](<05-Triton/Day27/experiment_report.md>) |
+| Day 27 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: first-call autotune and steady-state timings, guards and chosen config。 [报告](<05-Triton/Day27/experiment_report.md>) |
+| Day 28 | cpu | Experiment Verified | 22 Phase 4 CPU tests passed including fusion comparison and malformed metadata。 [报告](<05-Triton/Day28/experiment_report.md>) |
+| Day 28 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline。 [报告](<05-Triton/Day28/experiment_report.md>) |

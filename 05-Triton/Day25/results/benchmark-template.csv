@@ -1,0 +1,5 @@
+rows,width,dtype,block,device_median_ms
+256,513,float32,1024,
+256,513,float16,1024,
+256,2049,float32,4096,
+256,2049,float16,4096,

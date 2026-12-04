@@ -1,0 +1,9 @@
+mode,m,n,k,device_median_ms,gflops,max_abs_error
+tiled_16,127,251,65,,,
+register_1,127,251,65,,,
+register_2,127,251,65,,,
+register_4,127,251,65,,,
+tiled_16,256,256,256,,,
+register_1,256,256,256,,,
+register_2,256,256,256,,,
+register_4,256,256,256,,,

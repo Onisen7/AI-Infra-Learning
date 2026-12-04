@@ -1,0 +1,5 @@
+mode,rows,width,triton_block,device_median_ms
+torch,1024,65,,
+triton,1024,65,128,
+torch,1024,513,,
+triton,1024,513,1024,
