@@ -964,6 +964,19 @@
           "report": "09-AI-Infra/Day52/experiment_report.md"
         }
       }
+    },
+    "53": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day53/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 模型测试通过，真实 SGLang 服务与缓存指标待测。",
+          "report": "09-AI-Infra/Day53/experiment_report.md"
+        }
+      }
     }
   }
 }

@@ -1,0 +1,3 @@
+case,expected_reused_tokens,observed_engine_hits,ttft_ms,evidence
+partial_prefix,2,,,
+suffix_only,0,,,
