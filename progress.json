@@ -1003,6 +1003,19 @@
           "report": "09-AI-Infra/Day55/experiment_report.md"
         }
       }
+    },
+    "56": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day56/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "一项 CPU 集成测试通过，复用分块、调度、前缀与实际本机回环；真实 GPU 服务仍待测。",
+          "report": "09-AI-Infra/Day56/experiment_report.md"
+        }
+      }
     }
   }
 }
