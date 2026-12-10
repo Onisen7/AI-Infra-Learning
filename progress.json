@@ -886,6 +886,19 @@
           "report": "08-LLM-Systems/Day46/experiment_report.md"
         }
       }
+    },
+    "47": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day47/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 测试通过，检查因果性、前向形状、交叉熵和梯度。",
+          "report": "08-LLM-Systems/Day47/experiment_report.md"
+        }
+      }
     }
   }
 }

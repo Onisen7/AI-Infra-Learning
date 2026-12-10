@@ -1,0 +1,4 @@
+case,expected,observed,evidence
+uniform_logits,ln(4),,
+demo_output_shape,1x3x4,,
+causal_prefix,unchanged,,
