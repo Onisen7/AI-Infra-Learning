@@ -20,6 +20,14 @@ def native_target():
 def execute_i64(text: str, function: str, arguments: tuple[int, ...]) -> int:
     """Execute an i64 function whose parameter types are also all i64."""
     module = verified_module(text)
+    definition = module.get_function(function)
+    function_type = definition.global_value_type
+    parameters = function_type.get_function_parameters()
+    if (definition.is_declaration or function_type.is_function_vararg
+            or str(function_type.get_function_return()) != "i64"
+            or len(parameters) != len(arguments)
+            or any(str(parameter) != "i64" for parameter in parameters)):
+        raise ValueError("JIT function signature must match the i64 arguments and result")
     target = native_target()
     module.triple = llvm.get_default_triple()
     module.data_layout = str(target.target_data)

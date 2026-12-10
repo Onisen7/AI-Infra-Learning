@@ -704,6 +704,19 @@
           "report": "06-LLVM-Compiler/Day32/experiment_report.md"
         }
       }
+    },
+    "33": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day33/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "四项 CPU 测试通过，LLVM 22.1.0 原始和优化 IR 均在本机执行并对拍。",
+          "report": "06-LLVM-Compiler/Day33/experiment_report.md"
+        }
+      }
     }
   }
 }
