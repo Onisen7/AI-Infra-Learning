@@ -977,6 +977,19 @@
           "report": "09-AI-Infra/Day53/experiment_report.md"
         }
       }
+    },
+    "54": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day54/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 协议测试通过，验证首段、结束、usage 与截断检测。真实服务待测。",
+          "report": "09-AI-Infra/Day54/experiment_report.md"
+        }
+      }
     }
   }
 }
