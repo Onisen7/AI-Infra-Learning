@@ -72,6 +72,7 @@
 - [Day 52 · Continuous Batching 时间线](09-AI-Infra/Day52/README.md)
 - [Day 53 · SGLang 与前缀缓存](09-AI-Infra/Day53/README.md)
 - [Day 54 · 流式首段与结束计时](09-AI-Infra/Day54/README.md)
+- [Day 55 · 服务对照、吞吐与 p95](09-AI-Infra/Day55/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

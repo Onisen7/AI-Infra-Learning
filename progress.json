@@ -990,6 +990,19 @@
           "report": "09-AI-Infra/Day54/experiment_report.md"
         }
       }
+    },
+    "55": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day55/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，实际回环 HTTP 验证 4 条流式样本和 8 个合成输出 token；GPU 引擎待测。",
+          "report": "09-AI-Infra/Day55/experiment_report.md"
+        }
+      }
     }
   }
 }

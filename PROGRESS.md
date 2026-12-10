@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **54/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **55/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -60,6 +60,7 @@
 | [Day 52](<09-AI-Infra/Day52/README.md>) | Generated | Pending | — |
 | [Day 53](<09-AI-Infra/Day53/README.md>) | Generated | Pending | — |
 | [Day 54](<09-AI-Infra/Day54/README.md>) | Generated | Pending | — |
+| [Day 55](<09-AI-Infra/Day55/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -149,3 +150,4 @@
 | Day 52 | cpu | Experiment Verified | 三项 CPU 模拟测试通过，对照固定负载下整批与逐步准入。。 [报告](<09-AI-Infra/Day52/experiment_report.md>) |
 | Day 53 | cpu | Experiment Verified | 三项 CPU 模型测试通过，真实 SGLang 服务与缓存指标待测。。 [报告](<09-AI-Infra/Day53/experiment_report.md>) |
 | Day 54 | cpu | Experiment Verified | 三项 CPU 协议测试通过，验证首段、结束、usage 与截断检测。真实服务待测。。 [报告](<09-AI-Infra/Day54/experiment_report.md>) |
+| Day 55 | cpu | Experiment Verified | 三项 CPU 测试通过，实际回环 HTTP 验证 4 条流式样本和 8 个合成输出 token；GPU 引擎待测。。 [报告](<09-AI-Infra/Day55/experiment_report.md>) |
