@@ -2,38 +2,39 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **28/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **29/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
 | [Day 1](<01-GPU-Architecture/Day01/README.md>) | Archived | Completed | 学习者确认。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
 | [Day 2](<01-GPU-Architecture/Day02/README.md>) | Archived | In Progress | 课程已生成，学习者尚未确认全部完成。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
-| [Day 3](<01-GPU-Architecture/Day03/README.md>) | Generated | Pending | — |
-| [Day 4](<01-GPU-Architecture/Day04/README.md>) | Generated | Pending | — |
-| [Day 5](<01-GPU-Architecture/Day05/README.md>) | Generated | Pending | — |
-| [Day 6](<01-GPU-Architecture/Day06/README.md>) | Generated | Pending | — |
-| [Day 7](<01-GPU-Architecture/Day07/README.md>) | Generated | Pending | — |
-| [Day 8](<02-CUDA-Basics/Day08/README.md>) | Generated | Pending | — |
-| [Day 9](<02-CUDA-Basics/Day09/README.md>) | Generated | Pending | — |
-| [Day 10](<02-CUDA-Basics/Day10/README.md>) | Generated | Pending | — |
-| [Day 11](<02-CUDA-Basics/Day11/README.md>) | Generated | Pending | — |
-| [Day 12](<02-CUDA-Basics/Day12/README.md>) | Generated | Pending | — |
-| [Day 13](<02-CUDA-Basics/Day13/README.md>) | Generated | Pending | — |
-| [Day 14](<02-CUDA-Basics/Day14/README.md>) | Generated | Pending | — |
-| [Day 15](<04-Kernel-Optimization/Day15/README.md>) | Generated | Pending | — |
-| [Day 16](<04-Kernel-Optimization/Day16/README.md>) | Generated | Pending | — |
-| [Day 17](<04-Kernel-Optimization/Day17/README.md>) | Generated | Pending | — |
-| [Day 18](<04-Kernel-Optimization/Day18/README.md>) | Generated | Pending | — |
-| [Day 19](<04-Kernel-Optimization/Day19/README.md>) | Generated | Pending | — |
-| [Day 20](<04-Kernel-Optimization/Day20/README.md>) | Generated | Pending | — |
-| [Day 21](<04-Kernel-Optimization/Day21/README.md>) | Generated | Pending | — |
-| [Day 22](<05-Triton/Day22/README.md>) | Generated | Pending | — |
-| [Day 23](<05-Triton/Day23/README.md>) | Generated | Pending | — |
-| [Day 24](<05-Triton/Day24/README.md>) | Generated | Pending | — |
-| [Day 25](<05-Triton/Day25/README.md>) | Generated | Pending | — |
-| [Day 26](<05-Triton/Day26/README.md>) | Generated | Pending | — |
-| [Day 27](<05-Triton/Day27/README.md>) | Generated | Pending | — |
-| [Day 28](<05-Triton/Day28/README.md>) | Generated | Pending | — |
+| [Day 3](<01-GPU-Architecture/Day03/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/3) · `94427e2` |
+| [Day 4](<01-GPU-Architecture/Day04/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 5](<01-GPU-Architecture/Day05/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 6](<01-GPU-Architecture/Day06/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 7](<01-GPU-Architecture/Day07/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 8](<02-CUDA-Basics/Day08/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 9](<02-CUDA-Basics/Day09/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 10](<02-CUDA-Basics/Day10/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 11](<02-CUDA-Basics/Day11/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 12](<02-CUDA-Basics/Day12/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 13](<02-CUDA-Basics/Day13/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 14](<02-CUDA-Basics/Day14/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 15](<04-Kernel-Optimization/Day15/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 16](<04-Kernel-Optimization/Day16/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 17](<04-Kernel-Optimization/Day17/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 18](<04-Kernel-Optimization/Day18/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 19](<04-Kernel-Optimization/Day19/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 20](<04-Kernel-Optimization/Day20/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 21](<04-Kernel-Optimization/Day21/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 22](<05-Triton/Day22/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 23](<05-Triton/Day23/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 24](<05-Triton/Day24/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 25](<05-Triton/Day25/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 26](<05-Triton/Day26/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 27](<05-Triton/Day27/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 28](<05-Triton/Day28/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 29](<06-LLVM-Compiler/Day29/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -97,3 +98,4 @@
 | Day 27 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: first-call autotune and steady-state timings, guards and chosen config。 [报告](<05-Triton/Day27/experiment_report.md>) |
 | Day 28 | cpu | Experiment Verified | 22 Phase 4 CPU tests passed including fusion comparison and malformed metadata。 [报告](<05-Triton/Day28/experiment_report.md>) |
 | Day 28 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline。 [报告](<05-Triton/Day28/experiment_report.md>) |
+| Day 29 | cpu | Experiment Verified | Python 3.12 的四项 CPU 检查通过，Notebook 执行了逐 token 示例。。 [报告](<06-LLVM-Compiler/Day29/experiment_report.md>) |

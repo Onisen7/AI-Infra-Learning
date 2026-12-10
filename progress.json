@@ -56,7 +56,7 @@
       }
     },
     "3": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "01-GPU-Architecture/Day03/README.md",
       "experiments": {
@@ -72,10 +72,14 @@
           "summary": "CUDA 编译、正确性、CUDA Events 计时与 Nsight Compute 计数待执行",
           "report": "01-GPU-Architecture/Day03/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/3",
+        "commit": "94427e2dc9993a374daa0c4c302e4ef966fb5725"
       }
     },
     "4": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "01-GPU-Architecture/Day04/README.md",
       "experiments": {
@@ -91,10 +95,14 @@
           "summary": "CUDA 编译、实机对拍、Compute Sanitizer 与事件计时待执行",
           "report": "01-GPU-Architecture/Day04/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "5": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "01-GPU-Architecture/Day05/README.md",
       "experiments": {
@@ -110,10 +118,14 @@
           "summary": "CUDA 编译、实机对拍、CUDA Events、反汇编和 profiler 待执行",
           "report": "01-GPU-Architecture/Day05/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "6": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "01-GPU-Architecture/Day06/README.md",
       "experiments": {
@@ -129,10 +141,14 @@
           "summary": "CUDA 编译、实机对拍与性能测量待运行",
           "report": "01-GPU-Architecture/Day06/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "7": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "01-GPU-Architecture/Day07/README.md",
       "experiments": {
@@ -148,10 +164,14 @@
           "summary": "CUDA 编译、实机对拍与性能测量待运行",
           "report": "01-GPU-Architecture/Day07/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "8": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day08/README.md",
       "experiments": {
@@ -167,10 +187,14 @@
           "summary": "CUDA 编译、实机对拍、事件计时与 LeetGPU 评测待运行",
           "report": "02-CUDA-Basics/Day08/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "9": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day09/README.md",
       "experiments": {
@@ -186,10 +210,14 @@
           "summary": "CUDA 编译、正常链路和零线程配置错误的实机验证待运行",
           "report": "02-CUDA-Basics/Day09/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "10": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day10/README.md",
       "experiments": {
@@ -205,10 +233,14 @@
           "summary": "CUDA 编译、实机对拍与性能测量待运行",
           "report": "02-CUDA-Basics/Day10/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "11": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day11/README.md",
       "experiments": {
@@ -224,10 +256,14 @@
           "summary": "CUDA 编译、实机对拍、事件计时与 profiler 待执行",
           "report": "02-CUDA-Basics/Day11/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "12": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day12/README.md",
       "experiments": {
@@ -243,10 +279,14 @@
           "summary": "CUDA 编译、实机对拍、shuffle 与事件计时待执行",
           "report": "02-CUDA-Basics/Day12/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "13": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day13/README.md",
       "experiments": {
@@ -262,10 +302,14 @@
           "summary": "GPU validation pending: compile and run all four stream/memory modes, then collect device timeline",
           "report": "02-CUDA-Basics/Day13/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "14": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "02-CUDA-Basics/Day14/README.md",
       "experiments": {
@@ -281,10 +325,14 @@
           "summary": "GPU validation pending: six nvcc builds and --check runs, repeat CSV and optional timeline",
           "report": "02-CUDA-Basics/Day14/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "15": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day15/README.md",
       "experiments": {
@@ -300,10 +348,14 @@
           "summary": "GPU validation pending: nvcc correctness and CUDA events, optional cuBLAS in pedantic mode",
           "report": "04-Kernel-Optimization/Day15/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "16": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day16/README.md",
       "experiments": {
@@ -319,10 +371,14 @@
           "summary": "GPU validation pending: compile and benchmark naive and tile sizes 8 and 16",
           "report": "04-Kernel-Optimization/Day16/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "17": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day17/README.md",
       "experiments": {
@@ -338,10 +394,14 @@
           "summary": "GPU validation pending: nvcc variants and ptxas resources, then exact launch and event benchmarks",
           "report": "04-Kernel-Optimization/Day17/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "18": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day18/README.md",
       "experiments": {
@@ -357,10 +417,14 @@
           "summary": "GPU validation pending: nvcc build, five modes and optional actual instruction/counter checks",
           "report": "04-Kernel-Optimization/Day18/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "19": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day19/README.md",
       "experiments": {
@@ -376,10 +440,14 @@
           "summary": "GPU validation pending: matched CUDA event rows and DRAM/L2 Nsight Compute profile",
           "report": "04-Kernel-Optimization/Day19/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "20": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day20/README.md",
       "experiments": {
@@ -395,10 +463,14 @@
           "summary": "GPU validation pending: correctness before all 16 measurements, followed by per-shape ranking",
           "report": "04-Kernel-Optimization/Day20/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "21": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "04-Kernel-Optimization/Day21/README.md",
       "experiments": {
@@ -414,10 +486,14 @@
           "summary": "GPU validation pending: paired Day 15 and Day 20 CUDA results and profiling",
           "report": "04-Kernel-Optimization/Day21/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "22": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day22/README.md",
       "experiments": {
@@ -433,10 +509,14 @@
           "summary": "GPU validation pending: Triton and PyTorch output checks, CUDA event benchmark",
           "report": "05-Triton/Day22/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "23": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day23/README.md",
       "experiments": {
@@ -452,10 +532,14 @@
           "summary": "GPU validation pending: rectangular Triton vs PyTorch, guarded output, three layouts",
           "report": "05-Triton/Day23/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "24": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day24/README.md",
       "experiments": {
@@ -471,10 +555,14 @@
           "summary": "GPU validation pending: masked row centering, guards and timing against eager PyTorch",
           "report": "05-Triton/Day24/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "25": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day25/README.md",
       "experiments": {
@@ -490,10 +578,14 @@
           "summary": "GPU validation pending: FP32 and FP16 vs PyTorch float64 reference and CUDA timings",
           "report": "05-Triton/Day25/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "26": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day26/README.md",
       "experiments": {
@@ -509,10 +601,14 @@
           "summary": "GPU validation pending: one versus three CUDA launches and actual event timing",
           "report": "05-Triton/Day26/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "27": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day27/README.md",
       "experiments": {
@@ -528,10 +624,14 @@
           "summary": "GPU validation pending: first-call autotune and steady-state timings, guards and chosen config",
           "report": "05-Triton/Day27/experiment_report.md"
         }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
       }
     },
     "28": {
-      "course": "Generated",
+      "course": "Archived",
       "learning": "Pending",
       "lesson": "05-Triton/Day28/README.md",
       "experiments": {
@@ -546,6 +646,23 @@
           "status": "Experiment Pending",
           "summary": "GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline",
           "report": "05-Triton/Day28/experiment_report.md"
+        }
+      },
+      "archive": {
+        "pr": "https://github.com/Onisen7/AI-Infra-Learning/pull/8",
+        "commit": "ff02cbba819c17de2878c7231617b5484246d70a"
+      }
+    },
+    "29": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day29/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "Python 3.12 的四项 CPU 检查通过，Notebook 执行了逐 token 示例。",
+          "report": "06-LLVM-Compiler/Day29/experiment_report.md"
         }
       }
     }
