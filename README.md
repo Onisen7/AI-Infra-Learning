@@ -65,6 +65,7 @@
 - [Day 45 · 多头注意力的张量轴](08-LLM-Systems/Day45/README.md)
 - [Day 46 · nanoGPT 数据与错位标签](08-LLM-Systems/Day46/README.md)
 - [Day 47 · 小型 GPT 前向与训练损失](08-LLM-Systems/Day47/README.md)
+- [Day 48 · PyTorch CPU 训练与逐步生成](08-LLM-Systems/Day48/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

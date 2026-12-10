@@ -899,6 +899,19 @@
           "report": "08-LLM-Systems/Day47/experiment_report.md"
         }
       }
+    },
+    "48": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day48/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 测试通过，训练批损失下降且生成了正确的重复短序列。",
+          "report": "08-LLM-Systems/Day48/experiment_report.md"
+        }
+      }
     }
   }
 }
