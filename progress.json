@@ -860,6 +860,19 @@
           "report": "08-LLM-Systems/Day44/experiment_report.md"
         }
       }
+    },
+    "45": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day45/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 测试通过，逐 batch、逐 head 的参考与实际批量 SDPA 一致。",
+          "report": "08-LLM-Systems/Day45/experiment_report.md"
+        }
+      }
     }
   }
 }
