@@ -743,6 +743,19 @@
           "report": "06-LLVM-Compiler/Day35/experiment_report.md"
         }
       }
+    },
+    "36": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "07-MLIR-TVM/Day36/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，Notebook 展示了 2×3 形状和展平数据。",
+          "report": "07-MLIR-TVM/Day36/experiment_report.md"
+        }
+      }
     }
   }
 }
