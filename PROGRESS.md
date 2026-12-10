@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **48/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **49/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -54,6 +54,7 @@
 | [Day 46](<08-LLM-Systems/Day46/README.md>) | Generated | Pending | — |
 | [Day 47](<08-LLM-Systems/Day47/README.md>) | Generated | Pending | — |
 | [Day 48](<08-LLM-Systems/Day48/README.md>) | Generated | Pending | — |
+| [Day 49](<08-LLM-Systems/Day49/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -137,3 +138,4 @@
 | Day 46 | cpu | Experiment Verified | 三项 PyTorch CPU 数据测试通过，Notebook 输出了可手算的输入与目标。。 [报告](<08-LLM-Systems/Day46/experiment_report.md>) |
 | Day 47 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，检查因果性、前向形状、交叉熵和梯度。。 [报告](<08-LLM-Systems/Day47/experiment_report.md>) |
 | Day 48 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，训练批损失下降且生成了正确的重复短序列。。 [报告](<08-LLM-Systems/Day48/experiment_report.md>) |
+| Day 49 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，缓存单步 logits 与完整前缀重算一致。。 [报告](<08-LLM-Systems/Day49/experiment_report.md>) |

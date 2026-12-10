@@ -912,6 +912,19 @@
           "report": "08-LLM-Systems/Day48/experiment_report.md"
         }
       }
+    },
+    "49": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day49/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 测试通过，缓存单步 logits 与完整前缀重算一致。",
+          "report": "08-LLM-Systems/Day49/experiment_report.md"
+        }
+      }
     }
   }
 }
