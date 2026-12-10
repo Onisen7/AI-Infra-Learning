@@ -873,6 +873,19 @@
           "report": "08-LLM-Systems/Day45/experiment_report.md"
         }
       }
+    },
+    "46": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day46/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 数据测试通过，Notebook 输出了可手算的输入与目标。",
+          "report": "08-LLM-Systems/Day46/experiment_report.md"
+        }
+      }
     }
   }
 }

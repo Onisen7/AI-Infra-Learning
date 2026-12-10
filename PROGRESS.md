@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **45/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **46/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -51,6 +51,7 @@
 | [Day 43](<08-LLM-Systems/Day43/README.md>) | Generated | Pending | — |
 | [Day 44](<08-LLM-Systems/Day44/README.md>) | Generated | Pending | — |
 | [Day 45](<08-LLM-Systems/Day45/README.md>) | Generated | Pending | — |
+| [Day 46](<08-LLM-Systems/Day46/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -131,3 +132,4 @@
 | Day 43 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，Notebook 演示查表、线性投影和换轴。。 [报告](<08-LLM-Systems/Day43/experiment_report.md>) |
 | Day 44 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，独立计算与 SDPA 对拍全注意力和因果注意力。。 [报告](<08-LLM-Systems/Day44/experiment_report.md>) |
 | Day 45 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，逐 batch、逐 head 的参考与实际批量 SDPA 一致。。 [报告](<08-LLM-Systems/Day45/experiment_report.md>) |
+| Day 46 | cpu | Experiment Verified | 三项 PyTorch CPU 数据测试通过，Notebook 输出了可手算的输入与目标。。 [报告](<08-LLM-Systems/Day46/experiment_report.md>) |
