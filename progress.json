@@ -951,6 +951,19 @@
           "report": "09-AI-Infra/Day51/experiment_report.md"
         }
       }
+    },
+    "52": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day52/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 模拟测试通过，对照固定负载下整批与逐步准入。",
+          "report": "09-AI-Infra/Day52/experiment_report.md"
+        }
+      }
     }
   }
 }
