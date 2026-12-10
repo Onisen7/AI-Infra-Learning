@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **40/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **41/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -46,6 +46,7 @@
 | [Day 38](<07-MLIR-TVM/Day38/README.md>) | Generated | Pending | — |
 | [Day 39](<07-MLIR-TVM/Day39/README.md>) | Generated | Pending | — |
 | [Day 40](<07-MLIR-TVM/Day40/README.md>) | Generated | Pending | — |
+| [Day 41](<07-MLIR-TVM/Day41/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -121,3 +122,4 @@
 | Day 38 | cpu | Experiment Verified | 三项 CPU 测试通过，真实 MLIR 拒绝错轴，广播数值由 Python 独立参考对拍。。 [报告](<07-MLIR-TVM/Day38/experiment_report.md>) |
 | Day 39 | cpu | Experiment Verified | 三项 CPU 测试通过，真实 iree-opt 验证了三个转换阶段、替代形状与错误轴。。 [报告](<07-MLIR-TVM/Day39/experiment_report.md>) |
 | Day 40 | cpu | Experiment Verified | 三项 CPU 测试通过，IREE 编译并执行了广播模块并用 f32 参考结果对拍。。 [报告](<07-MLIR-TVM/Day40/experiment_report.md>) |
+| Day 41 | cpu | Experiment Verified | 三项 CPU 测试通过，TVM 0.27.0.post1 用 LLVM 后端实际执行并对拍边界。。 [报告](<07-MLIR-TVM/Day41/experiment_report.md>) |

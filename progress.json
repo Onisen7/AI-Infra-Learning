@@ -808,6 +808,19 @@
           "report": "07-MLIR-TVM/Day40/experiment_report.md"
         }
       }
+    },
+    "41": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "07-MLIR-TVM/Day41/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，TVM 0.27.0.post1 用 LLVM 后端实际执行并对拍边界。",
+          "report": "07-MLIR-TVM/Day41/experiment_report.md"
+        }
+      }
     }
   }
 }
