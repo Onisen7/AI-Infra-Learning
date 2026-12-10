@@ -1,0 +1,4 @@
+expression,bindings,expected,observed,error
+2 + 3 * 4,,14,,
+2 + x * 4,x=-3,-10,,
+x + 1,,,,

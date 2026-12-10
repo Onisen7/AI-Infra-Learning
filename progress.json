@@ -678,6 +678,19 @@
           "report": "06-LLVM-Compiler/Day30/experiment_report.md"
         }
       }
+    },
+    "31": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day31/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "四项 CPU 测试通过，Notebook 运行了变量绑定示例。",
+          "report": "06-LLVM-Compiler/Day31/experiment_report.md"
+        }
+      }
     }
   }
 }
