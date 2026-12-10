@@ -44,7 +44,7 @@ entry:
 
 ## 5. Project Practice
 
-以下第一条只需标准库。第二条验证带参数的函数，需要 Python 3.12 和测试用依赖 llvmlite 0.49.0（可在 Python 虚拟环境中安装）。也可先用 [CPU Notebook](experiments/day32_colab.ipynb) 看文本，未安装 LLVM 绑定时会跳过一项验证测试。
+生成文本只需 Python 标准库。运行带 `--verify` 的命令时，使用 Python 3.12 和测试用依赖 llvmlite 0.49.0（可在 Python 虚拟环境中安装）。也可先用 [CPU Notebook](experiments/day32_colab.ipynb) 看文本，未安装 LLVM 绑定时会跳过一项验证测试。
 
 ```bash
 python -B 06-LLVM-Compiler/Day32/examples/emit_ir.py "2 + 3 * 4"

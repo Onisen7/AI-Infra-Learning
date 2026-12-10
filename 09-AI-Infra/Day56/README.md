@@ -51,7 +51,7 @@ python -B -m unittest discover -s 09-AI-Infra/Day56/tests -v
 
 ## 6. Experimental Research
 
-将证据写成四列：假设、控制变量、可观测指标、结果范围。先做同设置下的正确性对拍，再比较冷前缀、共享前缀或不同并发。 [实验报告](experiment_report.md)
+在实验记录中写明假设、控制变量、可观测指标与适用范围。先做同设置下的正确性对拍，再比较冷前缀、共享前缀或不同并发。 [实验报告](experiment_report.md)
 
 ## 7. Research Extension
 

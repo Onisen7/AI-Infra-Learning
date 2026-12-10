@@ -146,9 +146,16 @@
 | Day 48 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，训练批损失下降且生成了正确的重复短序列。。 [报告](<08-LLM-Systems/Day48/experiment_report.md>) |
 | Day 49 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，缓存单步 logits 与完整前缀重算一致。。 [报告](<08-LLM-Systems/Day49/experiment_report.md>) |
 | Day 50 | cpu | Experiment Verified | 三项 CPU 模型测试通过，覆盖非连续物理块、容量失败与释放复用。。 [报告](<09-AI-Infra/Day50/experiment_report.md>) |
+| Day 50 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：vLLM 真实缓存容量与分块占用待测。 [报告](<09-AI-Infra/Day50/experiment_report.md>) |
 | Day 51 | cpu | Experiment Verified | 三项 CPU 测试通过，验证请求和回复解析。真实 vLLM 服务与 GPU 数据待测。。 [报告](<09-AI-Infra/Day51/experiment_report.md>) |
+| Day 51 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：vLLM 本地启动、模型及实际 usage 待测。 [报告](<09-AI-Infra/Day51/experiment_report.md>) |
 | Day 52 | cpu | Experiment Verified | 三项 CPU 模拟测试通过，对照固定负载下整批与逐步准入。。 [报告](<09-AI-Infra/Day52/experiment_report.md>) |
+| Day 52 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：真实引擎批处理与请求时延待测。 [报告](<09-AI-Infra/Day52/experiment_report.md>) |
 | Day 53 | cpu | Experiment Verified | 三项 CPU 模型测试通过，真实 SGLang 服务与缓存指标待测。。 [报告](<09-AI-Infra/Day53/experiment_report.md>) |
+| Day 53 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：SGLang 启动、前缀复用与首段延迟待测。 [报告](<09-AI-Infra/Day53/experiment_report.md>) |
 | Day 54 | cpu | Experiment Verified | 三项 CPU 协议测试通过，验证首段、结束、usage 与截断检测。真实服务待测。。 [报告](<09-AI-Infra/Day54/experiment_report.md>) |
+| Day 54 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：真实流式首段与完成时间待测。 [报告](<09-AI-Infra/Day54/experiment_report.md>) |
 | Day 55 | cpu | Experiment Verified | 三项 CPU 测试通过，实际回环 HTTP 验证 4 条流式样本和 8 个合成输出 token；GPU 引擎待测。。 [报告](<09-AI-Infra/Day55/experiment_report.md>) |
+| Day 55 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：两种引擎的吞吐、p95 和失败率待测。 [报告](<09-AI-Infra/Day55/experiment_report.md>) |
 | Day 56 | cpu | Experiment Verified | 一项 CPU 集成测试通过，复用分块、调度、前缀与实际本机回环；真实 GPU 服务仍待测。。 [报告](<09-AI-Infra/Day56/experiment_report.md>) |
+| Day 56 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：真实 vLLM/SGLang 同条件验收待测。 [报告](<09-AI-Infra/Day56/experiment_report.md>) |
