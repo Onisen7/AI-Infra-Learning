@@ -730,6 +730,19 @@
           "report": "06-LLVM-Compiler/Day34/experiment_report.md"
         }
       }
+    },
+    "35": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day35/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 集成测试通过，Notebook 执行了词法、语法、IR、LLVM 验证和本机 JIT。",
+          "report": "06-LLVM-Compiler/Day35/experiment_report.md"
+        }
+      }
     }
   }
 }

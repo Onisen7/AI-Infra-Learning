@@ -1,0 +1,4 @@
+case,input,expected,raw_ir_result,optimized_ir_result,artifact
+arithmetic,2 + 3 * 4,14,,,
+negative,x=0,2,,,
+nonnegative,x=1,3,,,

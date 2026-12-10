@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **34/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **35/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -40,6 +40,7 @@
 | [Day 32](<06-LLVM-Compiler/Day32/README.md>) | Generated | Pending | — |
 | [Day 33](<06-LLVM-Compiler/Day33/README.md>) | Generated | Pending | — |
 | [Day 34](<06-LLVM-Compiler/Day34/README.md>) | Generated | Pending | — |
+| [Day 35](<06-LLVM-Compiler/Day35/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -109,3 +110,4 @@
 | Day 32 | cpu | Experiment Verified | 四项 CPU 测试通过，LLVM 22.1.0 实际验证了三类 IR 模块。。 [报告](<06-LLVM-Compiler/Day32/experiment_report.md>) |
 | Day 33 | cpu | Experiment Verified | 四项 CPU 测试通过，LLVM 22.1.0 原始和优化 IR 均在本机执行并对拍。。 [报告](<06-LLVM-Compiler/Day33/experiment_report.md>) |
 | Day 34 | cpu | Experiment Verified | 三项 CPU 测试通过，验证了 LLVM 分支运行、极值行为及无效 phi。。 [报告](<06-LLVM-Compiler/Day34/experiment_report.md>) |
+| Day 35 | cpu | Experiment Verified | 三项 CPU 集成测试通过，Notebook 执行了词法、语法、IR、LLVM 验证和本机 JIT。。 [报告](<06-LLVM-Compiler/Day35/experiment_report.md>) |
