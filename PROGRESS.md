@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **31/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **32/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -37,6 +37,7 @@
 | [Day 29](<06-LLVM-Compiler/Day29/README.md>) | Generated | Pending | — |
 | [Day 30](<06-LLVM-Compiler/Day30/README.md>) | Generated | Pending | — |
 | [Day 31](<06-LLVM-Compiler/Day31/README.md>) | Generated | Pending | — |
+| [Day 32](<06-LLVM-Compiler/Day32/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -103,3 +104,4 @@
 | Day 29 | cpu | Experiment Verified | Python 3.12 的四项 CPU 检查通过，Notebook 执行了逐 token 示例。。 [报告](<06-LLVM-Compiler/Day29/experiment_report.md>) |
 | Day 30 | cpu | Experiment Verified | 五项 CPU 测试通过，并执行了 Notebook 的树形输出。。 [报告](<06-LLVM-Compiler/Day30/experiment_report.md>) |
 | Day 31 | cpu | Experiment Verified | 四项 CPU 测试通过，Notebook 运行了变量绑定示例。。 [报告](<06-LLVM-Compiler/Day31/experiment_report.md>) |
+| Day 32 | cpu | Experiment Verified | 四项 CPU 测试通过，LLVM 22.1.0 实际验证了三类 IR 模块。。 [报告](<06-LLVM-Compiler/Day32/experiment_report.md>) |

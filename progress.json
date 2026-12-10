@@ -691,6 +691,19 @@
           "report": "06-LLVM-Compiler/Day31/experiment_report.md"
         }
       }
+    },
+    "32": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day32/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "四项 CPU 测试通过，LLVM 22.1.0 实际验证了三类 IR 模块。",
+          "report": "06-LLVM-Compiler/Day32/experiment_report.md"
+        }
+      }
     }
   }
 }

@@ -49,6 +49,7 @@
 - [Day 29 · 从字符到 Token](06-LLVM-Compiler/Day29/README.md)
 - [Day 30 · 运算符优先级与 AST](06-LLVM-Compiler/Day30/README.md)
 - [Day 31 · AST 求值与变量绑定](06-LLVM-Compiler/Day31/README.md)
+- [Day 32 · 将 AST 翻译成 LLVM IR](06-LLVM-Compiler/Day32/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
