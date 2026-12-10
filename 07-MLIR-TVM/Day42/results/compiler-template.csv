@@ -1,0 +1,4 @@
+mode,shape,expected_first,observed_first,evidence
+identity,2x3,-2,,
+relu,2x3,0,,
+relu,3x1,0,,

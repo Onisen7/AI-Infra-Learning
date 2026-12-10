@@ -21,17 +21,22 @@ def reference(matrix: TensorLiteral, bias: tuple[int, ...]) -> tuple[tuple[float
     return tuple(tuple(float32(a + b) for a, b in zip(row, bias)) for row in matrix.rows)
 
 
-def emit_broadcast(rows: int, columns: int) -> str:
+def emit_broadcast(rows: int, columns: int, *, relu: bool = False) -> str:
     if min(rows, columns) < 1:
         raise ValueError("rows and columns must be positive")
     tensor = tensor_type((rows, columns))
     vector = f"tensor<{columns}xf32>"
+    tail = f"    return %sum : {tensor}"
+    if relu:
+        tail = (f"    %zero = arith.constant dense<0.0> : {tensor}\n"
+                f"    %out = arith.maximumf %sum, %zero : {tensor}\n"
+                f"    return %out : {tensor}")
     return f"""module {{
   func.func @bias_add(%a: {tensor}, %bias: {vector}) -> {tensor} {{
     %init = tensor.empty() : {tensor}
     %wide = linalg.broadcast ins(%bias : {vector}) outs(%init : {tensor}) dimensions = [0]
     %sum = arith.addf %a, %wide : {tensor}
-    return %sum : {tensor}
+{tail}
   }}
 }}
 """
