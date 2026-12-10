@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **29/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **30/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -35,6 +35,7 @@
 | [Day 27](<05-Triton/Day27/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
 | [Day 28](<05-Triton/Day28/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
 | [Day 29](<06-LLVM-Compiler/Day29/README.md>) | Generated | Pending | — |
+| [Day 30](<06-LLVM-Compiler/Day30/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -99,3 +100,4 @@
 | Day 28 | cpu | Experiment Verified | 22 Phase 4 CPU tests passed including fusion comparison and malformed metadata。 [报告](<05-Triton/Day28/experiment_report.md>) |
 | Day 28 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline。 [报告](<05-Triton/Day28/experiment_report.md>) |
 | Day 29 | cpu | Experiment Verified | Python 3.12 的四项 CPU 检查通过，Notebook 执行了逐 token 示例。。 [报告](<06-LLVM-Compiler/Day29/experiment_report.md>) |
+| Day 30 | cpu | Experiment Verified | 五项 CPU 测试通过，并执行了 Notebook 的树形输出。。 [报告](<06-LLVM-Compiler/Day30/experiment_report.md>) |

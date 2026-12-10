@@ -1,0 +1,5 @@
+source,expected_root,observed_tree,observed_error
+2 + 3 * 4,+,,
+(2 + 3) * 4,*,,
+9 - 3 - 2,-,,
+(2+3,,,

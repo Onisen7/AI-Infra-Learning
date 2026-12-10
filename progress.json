@@ -665,6 +665,19 @@
           "report": "06-LLVM-Compiler/Day29/experiment_report.md"
         }
       }
+    },
+    "30": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day30/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "五项 CPU 测试通过，并执行了 Notebook 的树形输出。",
+          "report": "06-LLVM-Compiler/Day30/experiment_report.md"
+        }
+      }
     }
   }
 }
