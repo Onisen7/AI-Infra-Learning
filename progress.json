@@ -717,6 +717,19 @@
           "report": "06-LLVM-Compiler/Day33/experiment_report.md"
         }
       }
+    },
+    "34": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "06-LLVM-Compiler/Day34/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，验证了 LLVM 分支运行、极值行为及无效 phi。",
+          "report": "06-LLVM-Compiler/Day34/experiment_report.md"
+        }
+      }
     }
   }
 }

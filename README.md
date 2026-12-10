@@ -51,6 +51,7 @@
 - [Day 31 · AST 求值与变量绑定](06-LLVM-Compiler/Day31/README.md)
 - [Day 32 · 将 AST 翻译成 LLVM IR](06-LLVM-Compiler/Day32/README.md)
 - [Day 33 · LLVM 优化前后执行对拍](06-LLVM-Compiler/Day33/README.md)
+- [Day 34 · LLVM 控制流与 Phi](06-LLVM-Compiler/Day34/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
