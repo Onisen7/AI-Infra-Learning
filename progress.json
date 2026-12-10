@@ -938,6 +938,19 @@
           "report": "09-AI-Infra/Day50/experiment_report.md"
         }
       }
+    },
+    "51": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day51/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，验证请求和回复解析。真实 vLLM 服务与 GPU 数据待测。",
+          "report": "09-AI-Infra/Day51/experiment_report.md"
+        }
+      }
     }
   }
 }
