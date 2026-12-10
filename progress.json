@@ -782,6 +782,19 @@
           "report": "07-MLIR-TVM/Day38/experiment_report.md"
         }
       }
+    },
+    "39": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "07-MLIR-TVM/Day39/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，真实 iree-opt 验证了三个转换阶段、替代形状与错误轴。",
+          "report": "07-MLIR-TVM/Day39/experiment_report.md"
+        }
+      }
     }
   }
 }
