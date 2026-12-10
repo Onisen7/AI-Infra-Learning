@@ -847,6 +847,19 @@
           "report": "08-LLM-Systems/Day43/experiment_report.md"
         }
       }
+    },
+    "44": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day44/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 测试通过，独立计算与 SDPA 对拍全注意力和因果注意力。",
+          "report": "08-LLM-Systems/Day44/experiment_report.md"
+        }
+      }
     }
   }
 }

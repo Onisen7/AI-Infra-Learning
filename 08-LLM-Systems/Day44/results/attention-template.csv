@@ -1,0 +1,3 @@
+case,expected_first_key_weight,expected_future_weight,observed,evidence
+causal,1,0,,
+full,,,,
