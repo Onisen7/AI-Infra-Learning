@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **37/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **38/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -43,6 +43,7 @@
 | [Day 35](<06-LLVM-Compiler/Day35/README.md>) | Generated | Pending | — |
 | [Day 36](<07-MLIR-TVM/Day36/README.md>) | Generated | Pending | — |
 | [Day 37](<07-MLIR-TVM/Day37/README.md>) | Generated | Pending | — |
+| [Day 38](<07-MLIR-TVM/Day38/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -115,3 +116,4 @@
 | Day 35 | cpu | Experiment Verified | 三项 CPU 集成测试通过，Notebook 执行了词法、语法、IR、LLVM 验证和本机 JIT。。 [报告](<06-LLVM-Compiler/Day35/experiment_report.md>) |
 | Day 36 | cpu | Experiment Verified | 三项 CPU 测试通过，Notebook 展示了 2×3 形状和展平数据。。 [报告](<07-MLIR-TVM/Day36/experiment_report.md>) |
 | Day 37 | cpu | Experiment Verified | 三项 CPU 测试通过，IREE 3.14.0 的 MLIR 验证器核对了合法模块与错类型。。 [报告](<07-MLIR-TVM/Day37/experiment_report.md>) |
+| Day 38 | cpu | Experiment Verified | 三项 CPU 测试通过，真实 MLIR 拒绝错轴，广播数值由 Python 独立参考对拍。。 [报告](<07-MLIR-TVM/Day38/experiment_report.md>) |

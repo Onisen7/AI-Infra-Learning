@@ -55,6 +55,7 @@
 - [Day 35 · LLVM 阶段验收](06-LLVM-Compiler/Day35/README.md)
 - [Day 36 · MLIR Toy 与张量形状](07-MLIR-TVM/Day36/README.md)
 - [Day 37 · MLIR 方言与张量加法](07-MLIR-TVM/Day37/README.md)
+- [Day 38 · MLIR 广播与形状验证](07-MLIR-TVM/Day38/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 
