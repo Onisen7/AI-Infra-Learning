@@ -2,7 +2,7 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **42/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **43/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
@@ -48,6 +48,7 @@
 | [Day 40](<07-MLIR-TVM/Day40/README.md>) | Generated | Pending | — |
 | [Day 41](<07-MLIR-TVM/Day41/README.md>) | Generated | Pending | — |
 | [Day 42](<07-MLIR-TVM/Day42/README.md>) | Generated | Pending | — |
+| [Day 43](<08-LLM-Systems/Day43/README.md>) | Generated | Pending | — |
 | 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
 
 ## 实验验证
@@ -125,3 +126,4 @@
 | Day 40 | cpu | Experiment Verified | 三项 CPU 测试通过，IREE 编译并执行了广播模块并用 f32 参考结果对拍。。 [报告](<07-MLIR-TVM/Day40/experiment_report.md>) |
 | Day 41 | cpu | Experiment Verified | 三项 CPU 测试通过，TVM 0.27.0.post1 用 LLVM 后端实际执行并对拍边界。。 [报告](<07-MLIR-TVM/Day41/experiment_report.md>) |
 | Day 42 | cpu | Experiment Verified | 三项 CPU 集成测试通过，两种算子图通过 MLIR 验证并由 IREE 实机执行与对拍。。 [报告](<07-MLIR-TVM/Day42/experiment_report.md>) |
+| Day 43 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，Notebook 演示查表、线性投影和换轴。。 [报告](<08-LLM-Systems/Day43/experiment_report.md>) |

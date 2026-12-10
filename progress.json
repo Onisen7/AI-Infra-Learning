@@ -834,6 +834,19 @@
           "report": "07-MLIR-TVM/Day42/experiment_report.md"
         }
       }
+    },
+    "43": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "08-LLM-Systems/Day43/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 PyTorch CPU 测试通过，Notebook 演示查表、线性投影和换轴。",
+          "report": "08-LLM-Systems/Day43/experiment_report.md"
+        }
+      }
     }
   }
 }
