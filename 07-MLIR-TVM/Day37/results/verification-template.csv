@@ -1,0 +1,4 @@
+case,expected_shape,expected_valid,actual_valid,diagnostic
+valid,2x3,true,,
+different_shapes,,false,,
+wrong_return,,false,,

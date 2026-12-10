@@ -1,0 +1,4 @@
+input,expected_path,expected_value,observed_value,verified
+-3,negative,5,,
+0,other,1,,
+5,other,6,,

@@ -1,0 +1,4 @@
+case,expected_valid,expected_shape,actual_valid,evidence
+row_bias,true,2x3,,
+short_bias,false,,,
+wrong_dimension,false,,,

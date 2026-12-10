@@ -1,0 +1,5 @@
+claim,scope,environment,evidence,result
+block_mapping,cpu_model,,,
+streaming_protocol,synthetic_loopback,,,
+vllm_serving,gpu,,,
+sglang_serving,gpu,,,

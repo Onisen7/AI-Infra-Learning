@@ -1,0 +1,4 @@
+case,expected_rows,expected_columns,observed_shape,error
+wide,2,3,,
+tall,3,2,,
+irregular,,,,

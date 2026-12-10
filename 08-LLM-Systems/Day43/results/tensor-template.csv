@@ -1,0 +1,4 @@
+case,expected_shape,observed_shape,evidence
+embedding,2x2x3,,
+projection,2x2x2,,
+transposed_view,3x2x2,,

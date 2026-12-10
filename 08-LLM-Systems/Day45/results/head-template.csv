@@ -1,0 +1,4 @@
+phase,expected_shape,observed_shape,evidence
+split,2x2x3x2,,
+per_head_scores,3x3,,
+merge,2x3x4,,

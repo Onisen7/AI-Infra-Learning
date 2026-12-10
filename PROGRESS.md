@@ -2,39 +2,66 @@
 
 本页由 [progress.json](progress.json) 生成。更新状态使用项目 Skill 的进度工具。
 
-已生成 **28/56**，已归档 **2/56**，学习者已确认完成 **1/56（约 1.79%）**。
+已生成 **56/56**，已归档 **28/56**，学习者已确认完成 **1/56（约 1.79%）**。
 
 | 课程 | 课程状态 | 个人学习 | 依据 |
 |---|---|---|---|
 | [Day 1](<01-GPU-Architecture/Day01/README.md>) | Archived | Completed | 学习者确认。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
 | [Day 2](<01-GPU-Architecture/Day02/README.md>) | Archived | In Progress | 课程已生成，学习者尚未确认全部完成。[归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/1) · `332cb98` |
-| [Day 3](<01-GPU-Architecture/Day03/README.md>) | Generated | Pending | — |
-| [Day 4](<01-GPU-Architecture/Day04/README.md>) | Generated | Pending | — |
-| [Day 5](<01-GPU-Architecture/Day05/README.md>) | Generated | Pending | — |
-| [Day 6](<01-GPU-Architecture/Day06/README.md>) | Generated | Pending | — |
-| [Day 7](<01-GPU-Architecture/Day07/README.md>) | Generated | Pending | — |
-| [Day 8](<02-CUDA-Basics/Day08/README.md>) | Generated | Pending | — |
-| [Day 9](<02-CUDA-Basics/Day09/README.md>) | Generated | Pending | — |
-| [Day 10](<02-CUDA-Basics/Day10/README.md>) | Generated | Pending | — |
-| [Day 11](<02-CUDA-Basics/Day11/README.md>) | Generated | Pending | — |
-| [Day 12](<02-CUDA-Basics/Day12/README.md>) | Generated | Pending | — |
-| [Day 13](<02-CUDA-Basics/Day13/README.md>) | Generated | Pending | — |
-| [Day 14](<02-CUDA-Basics/Day14/README.md>) | Generated | Pending | — |
-| [Day 15](<04-Kernel-Optimization/Day15/README.md>) | Generated | Pending | — |
-| [Day 16](<04-Kernel-Optimization/Day16/README.md>) | Generated | Pending | — |
-| [Day 17](<04-Kernel-Optimization/Day17/README.md>) | Generated | Pending | — |
-| [Day 18](<04-Kernel-Optimization/Day18/README.md>) | Generated | Pending | — |
-| [Day 19](<04-Kernel-Optimization/Day19/README.md>) | Generated | Pending | — |
-| [Day 20](<04-Kernel-Optimization/Day20/README.md>) | Generated | Pending | — |
-| [Day 21](<04-Kernel-Optimization/Day21/README.md>) | Generated | Pending | — |
-| [Day 22](<05-Triton/Day22/README.md>) | Generated | Pending | — |
-| [Day 23](<05-Triton/Day23/README.md>) | Generated | Pending | — |
-| [Day 24](<05-Triton/Day24/README.md>) | Generated | Pending | — |
-| [Day 25](<05-Triton/Day25/README.md>) | Generated | Pending | — |
-| [Day 26](<05-Triton/Day26/README.md>) | Generated | Pending | — |
-| [Day 27](<05-Triton/Day27/README.md>) | Generated | Pending | — |
-| [Day 28](<05-Triton/Day28/README.md>) | Generated | Pending | — |
-| 其余日期 | Planned | Pending | [学习路线](ROADMAP.md) |
+| [Day 3](<01-GPU-Architecture/Day03/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/3) · `94427e2` |
+| [Day 4](<01-GPU-Architecture/Day04/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 5](<01-GPU-Architecture/Day05/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 6](<01-GPU-Architecture/Day06/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 7](<01-GPU-Architecture/Day07/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 8](<02-CUDA-Basics/Day08/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 9](<02-CUDA-Basics/Day09/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 10](<02-CUDA-Basics/Day10/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 11](<02-CUDA-Basics/Day11/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 12](<02-CUDA-Basics/Day12/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 13](<02-CUDA-Basics/Day13/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 14](<02-CUDA-Basics/Day14/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 15](<04-Kernel-Optimization/Day15/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 16](<04-Kernel-Optimization/Day16/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 17](<04-Kernel-Optimization/Day17/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 18](<04-Kernel-Optimization/Day18/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 19](<04-Kernel-Optimization/Day19/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 20](<04-Kernel-Optimization/Day20/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 21](<04-Kernel-Optimization/Day21/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 22](<05-Triton/Day22/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 23](<05-Triton/Day23/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 24](<05-Triton/Day24/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 25](<05-Triton/Day25/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 26](<05-Triton/Day26/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 27](<05-Triton/Day27/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 28](<05-Triton/Day28/README.md>) | Archived | Pending | [归档 PR](https://github.com/Onisen7/AI-Infra-Learning/pull/8) · `ff02cbb` |
+| [Day 29](<06-LLVM-Compiler/Day29/README.md>) | Generated | Pending | — |
+| [Day 30](<06-LLVM-Compiler/Day30/README.md>) | Generated | Pending | — |
+| [Day 31](<06-LLVM-Compiler/Day31/README.md>) | Generated | Pending | — |
+| [Day 32](<06-LLVM-Compiler/Day32/README.md>) | Generated | Pending | — |
+| [Day 33](<06-LLVM-Compiler/Day33/README.md>) | Generated | Pending | — |
+| [Day 34](<06-LLVM-Compiler/Day34/README.md>) | Generated | Pending | — |
+| [Day 35](<06-LLVM-Compiler/Day35/README.md>) | Generated | Pending | — |
+| [Day 36](<07-MLIR-TVM/Day36/README.md>) | Generated | Pending | — |
+| [Day 37](<07-MLIR-TVM/Day37/README.md>) | Generated | Pending | — |
+| [Day 38](<07-MLIR-TVM/Day38/README.md>) | Generated | Pending | — |
+| [Day 39](<07-MLIR-TVM/Day39/README.md>) | Generated | Pending | — |
+| [Day 40](<07-MLIR-TVM/Day40/README.md>) | Generated | Pending | — |
+| [Day 41](<07-MLIR-TVM/Day41/README.md>) | Generated | Pending | — |
+| [Day 42](<07-MLIR-TVM/Day42/README.md>) | Generated | Pending | — |
+| [Day 43](<08-LLM-Systems/Day43/README.md>) | Generated | Pending | — |
+| [Day 44](<08-LLM-Systems/Day44/README.md>) | Generated | Pending | — |
+| [Day 45](<08-LLM-Systems/Day45/README.md>) | Generated | Pending | — |
+| [Day 46](<08-LLM-Systems/Day46/README.md>) | Generated | Pending | — |
+| [Day 47](<08-LLM-Systems/Day47/README.md>) | Generated | Pending | — |
+| [Day 48](<08-LLM-Systems/Day48/README.md>) | Generated | Pending | — |
+| [Day 49](<08-LLM-Systems/Day49/README.md>) | Generated | Pending | — |
+| [Day 50](<09-AI-Infra/Day50/README.md>) | Generated | Pending | — |
+| [Day 51](<09-AI-Infra/Day51/README.md>) | Generated | Pending | — |
+| [Day 52](<09-AI-Infra/Day52/README.md>) | Generated | Pending | — |
+| [Day 53](<09-AI-Infra/Day53/README.md>) | Generated | Pending | — |
+| [Day 54](<09-AI-Infra/Day54/README.md>) | Generated | Pending | — |
+| [Day 55](<09-AI-Infra/Day55/README.md>) | Generated | Pending | — |
+| [Day 56](<09-AI-Infra/Day56/README.md>) | Generated | Pending | — |
 
 ## 实验验证
 
@@ -97,3 +124,38 @@
 | Day 27 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: first-call autotune and steady-state timings, guards and chosen config。 [报告](<05-Triton/Day27/experiment_report.md>) |
 | Day 28 | cpu | Experiment Verified | 22 Phase 4 CPU tests passed including fusion comparison and malformed metadata。 [报告](<05-Triton/Day28/experiment_report.md>) |
 | Day 28 | gpu | Experiment Pending · GPU validation pending | GPU validation pending: matched Triton and CUDA correctness, paired event benchmark and optional timeline。 [报告](<05-Triton/Day28/experiment_report.md>) |
+| Day 29 | cpu | Experiment Verified | Python 3.12 的四项 CPU 检查通过，Notebook 执行了逐 token 示例。。 [报告](<06-LLVM-Compiler/Day29/experiment_report.md>) |
+| Day 30 | cpu | Experiment Verified | 五项 CPU 测试通过，并执行了 Notebook 的树形输出。。 [报告](<06-LLVM-Compiler/Day30/experiment_report.md>) |
+| Day 31 | cpu | Experiment Verified | 四项 CPU 测试通过，Notebook 运行了变量绑定示例。。 [报告](<06-LLVM-Compiler/Day31/experiment_report.md>) |
+| Day 32 | cpu | Experiment Verified | 四项 CPU 测试通过，LLVM 22.1.0 实际验证了三类 IR 模块。。 [报告](<06-LLVM-Compiler/Day32/experiment_report.md>) |
+| Day 33 | cpu | Experiment Verified | 四项 CPU 测试通过，LLVM 22.1.0 原始和优化 IR 均在本机执行并对拍。。 [报告](<06-LLVM-Compiler/Day33/experiment_report.md>) |
+| Day 34 | cpu | Experiment Verified | 三项 CPU 测试通过，验证了 LLVM 分支运行、极值行为及无效 phi。。 [报告](<06-LLVM-Compiler/Day34/experiment_report.md>) |
+| Day 35 | cpu | Experiment Verified | 三项 CPU 集成测试通过，Notebook 执行了词法、语法、IR、LLVM 验证和本机 JIT。。 [报告](<06-LLVM-Compiler/Day35/experiment_report.md>) |
+| Day 36 | cpu | Experiment Verified | 三项 CPU 测试通过，Notebook 展示了 2×3 形状和展平数据。。 [报告](<07-MLIR-TVM/Day36/experiment_report.md>) |
+| Day 37 | cpu | Experiment Verified | 三项 CPU 测试通过，IREE 3.14.0 的 MLIR 验证器核对了合法模块与错类型。。 [报告](<07-MLIR-TVM/Day37/experiment_report.md>) |
+| Day 38 | cpu | Experiment Verified | 三项 CPU 测试通过，真实 MLIR 拒绝错轴，广播数值由 Python 独立参考对拍。。 [报告](<07-MLIR-TVM/Day38/experiment_report.md>) |
+| Day 39 | cpu | Experiment Verified | 三项 CPU 测试通过，真实 iree-opt 验证了三个转换阶段、替代形状与错误轴。。 [报告](<07-MLIR-TVM/Day39/experiment_report.md>) |
+| Day 40 | cpu | Experiment Verified | 三项 CPU 测试通过，IREE 编译并执行了广播模块并用 f32 参考结果对拍。。 [报告](<07-MLIR-TVM/Day40/experiment_report.md>) |
+| Day 41 | cpu | Experiment Verified | 三项 CPU 测试通过，TVM 0.27.0.post1 用 LLVM 后端实际执行并对拍边界。。 [报告](<07-MLIR-TVM/Day41/experiment_report.md>) |
+| Day 42 | cpu | Experiment Verified | 三项 CPU 集成测试通过，两种算子图通过 MLIR 验证并由 IREE 实机执行与对拍。。 [报告](<07-MLIR-TVM/Day42/experiment_report.md>) |
+| Day 43 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，Notebook 演示查表、线性投影和换轴。。 [报告](<08-LLM-Systems/Day43/experiment_report.md>) |
+| Day 44 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，独立计算与 SDPA 对拍全注意力和因果注意力。。 [报告](<08-LLM-Systems/Day44/experiment_report.md>) |
+| Day 45 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，逐 batch、逐 head 的参考与实际批量 SDPA 一致。。 [报告](<08-LLM-Systems/Day45/experiment_report.md>) |
+| Day 46 | cpu | Experiment Verified | 三项 PyTorch CPU 数据测试通过，Notebook 输出了可手算的输入与目标。。 [报告](<08-LLM-Systems/Day46/experiment_report.md>) |
+| Day 47 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，检查因果性、前向形状、交叉熵和梯度。。 [报告](<08-LLM-Systems/Day47/experiment_report.md>) |
+| Day 48 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，训练批损失下降且生成了正确的重复短序列。。 [报告](<08-LLM-Systems/Day48/experiment_report.md>) |
+| Day 49 | cpu | Experiment Verified | 三项 PyTorch CPU 测试通过，缓存单步 logits 与完整前缀重算一致。。 [报告](<08-LLM-Systems/Day49/experiment_report.md>) |
+| Day 50 | cpu | Experiment Verified | 三项 CPU 模型测试通过，覆盖非连续物理块、容量失败与释放复用。。 [报告](<09-AI-Infra/Day50/experiment_report.md>) |
+| Day 50 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：vLLM 真实缓存容量与分块占用待测。 [报告](<09-AI-Infra/Day50/experiment_report.md>) |
+| Day 51 | cpu | Experiment Verified | 三项 CPU 测试通过，验证请求和回复解析。真实 vLLM 服务与 GPU 数据待测。。 [报告](<09-AI-Infra/Day51/experiment_report.md>) |
+| Day 51 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：vLLM 本地启动、模型及实际 usage 待测。 [报告](<09-AI-Infra/Day51/experiment_report.md>) |
+| Day 52 | cpu | Experiment Verified | 三项 CPU 模拟测试通过，对照固定负载下整批与逐步准入。。 [报告](<09-AI-Infra/Day52/experiment_report.md>) |
+| Day 52 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：真实引擎批处理与请求时延待测。 [报告](<09-AI-Infra/Day52/experiment_report.md>) |
+| Day 53 | cpu | Experiment Verified | 三项 CPU 模型测试通过，真实 SGLang 服务与缓存指标待测。。 [报告](<09-AI-Infra/Day53/experiment_report.md>) |
+| Day 53 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：SGLang 启动、前缀复用与首段延迟待测。 [报告](<09-AI-Infra/Day53/experiment_report.md>) |
+| Day 54 | cpu | Experiment Verified | 三项 CPU 协议测试通过，验证首段、结束、usage 与截断检测。真实服务待测。。 [报告](<09-AI-Infra/Day54/experiment_report.md>) |
+| Day 54 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：真实流式首段与完成时间待测。 [报告](<09-AI-Infra/Day54/experiment_report.md>) |
+| Day 55 | cpu | Experiment Verified | 三项 CPU 测试通过，实际回环 HTTP 验证 4 条流式样本和 8 个合成输出 token；GPU 引擎待测。。 [报告](<09-AI-Infra/Day55/experiment_report.md>) |
+| Day 55 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：两种引擎的吞吐、p95 和失败率待测。 [报告](<09-AI-Infra/Day55/experiment_report.md>) |
+| Day 56 | cpu | Experiment Verified | 一项 CPU 集成测试通过，复用分块、调度、前缀与实际本机回环；真实 GPU 服务仍待测。。 [报告](<09-AI-Infra/Day56/experiment_report.md>) |
+| Day 56 | gpu | Experiment Pending · GPU validation pending | GPU validation pending：真实 vLLM/SGLang 同条件验收待测。 [报告](<09-AI-Infra/Day56/experiment_report.md>) |

@@ -1,0 +1,4 @@
+case,context,start,expected_valid,observed,evidence
+initial,3,0,true,,
+last_of_six,3,2,true,,
+missing_target,3,3,false,,
