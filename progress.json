@@ -795,6 +795,19 @@
           "report": "07-MLIR-TVM/Day39/experiment_report.md"
         }
       }
+    },
+    "40": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "07-MLIR-TVM/Day40/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，IREE 编译并执行了广播模块并用 f32 参考结果对拍。",
+          "report": "07-MLIR-TVM/Day40/experiment_report.md"
+        }
+      }
     }
   }
 }

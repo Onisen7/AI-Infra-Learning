@@ -57,6 +57,7 @@
 - [Day 37 · MLIR 方言与张量加法](07-MLIR-TVM/Day37/README.md)
 - [Day 38 · MLIR 广播与形状验证](07-MLIR-TVM/Day38/README.md)
 - [Day 39 · MLIR 降层与循环](07-MLIR-TVM/Day39/README.md)
+- [Day 40 · 用 IREE 实际执行 MLIR](07-MLIR-TVM/Day40/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

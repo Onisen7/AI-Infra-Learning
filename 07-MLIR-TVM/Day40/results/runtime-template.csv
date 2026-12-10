@@ -1,0 +1,4 @@
+case,expected_shape,expected_last,observed_last,evidence,compile_ms,execute_ms
+rectangular,2x3,36,,,,
+single_column,3x1,-4,,,,
+rounding,1x1,16777216,,,,
