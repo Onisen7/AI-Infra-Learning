@@ -756,6 +756,19 @@
           "report": "07-MLIR-TVM/Day36/experiment_report.md"
         }
       }
+    },
+    "37": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "07-MLIR-TVM/Day37/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 测试通过，IREE 3.14.0 的 MLIR 验证器核对了合法模块与错类型。",
+          "report": "07-MLIR-TVM/Day37/experiment_report.md"
+        }
+      }
     }
   }
 }
