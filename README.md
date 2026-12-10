@@ -67,6 +67,7 @@
 - [Day 47 · 小型 GPT 前向与训练损失](08-LLM-Systems/Day47/README.md)
 - [Day 48 · PyTorch CPU 训练与逐步生成](08-LLM-Systems/Day48/README.md)
 - [Day 49 · KV Cache 和推理复盘](08-LLM-Systems/Day49/README.md)
+- [Day 50 · vLLM PagedAttention 的 KV 分块](09-AI-Infra/Day50/README.md)
 - [56 天路线](ROADMAP.md) · [学习进度与实验状态](PROGRESS.md) · [维护规范](AGENTS.md)。
 - [GPU 基础](knowledge-base/gpu/warp.md) · [C++ 基础](knowledge-base/cpp/arrays.md) · [体系结构基础](knowledge-base/computer-architecture/instruction-execution.md)。
 

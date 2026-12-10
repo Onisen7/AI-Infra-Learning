@@ -925,6 +925,19 @@
           "report": "08-LLM-Systems/Day49/experiment_report.md"
         }
       }
+    },
+    "50": {
+      "course": "Generated",
+      "learning": "Pending",
+      "lesson": "09-AI-Infra/Day50/README.md",
+      "experiments": {
+        "cpu-lesson": {
+          "scope": "cpu",
+          "status": "Experiment Verified",
+          "summary": "三项 CPU 模型测试通过，覆盖非连续物理块、容量失败与释放复用。",
+          "report": "09-AI-Infra/Day50/experiment_report.md"
+        }
+      }
     }
   }
 }
